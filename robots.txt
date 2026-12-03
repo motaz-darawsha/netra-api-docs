@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://motaz-darawsha.github.io/netra-api-docs/sitemap.xml
