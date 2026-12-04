@@ -1,0 +1,1662 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark" class="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>API reference — Netra v1</title>
+  <meta name="description" content="Every Netra v1 route for Paper and Velocity: request examples, response payloads, parameters, fields, status codes and limits.">
+  <meta name="theme-color" content="#141110">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://motaz-darawsha.github.io/netra-api-docs/api/index.html">
+  <link rel="alternate" hreflang="en" href="https://motaz-darawsha.github.io/netra-api-docs/api/index.html">
+  <link rel="alternate" hreflang="ar" href="https://motaz-darawsha.github.io/netra-api-docs/ar/api/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://motaz-darawsha.github.io/netra-api-docs/api/index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="API reference — Netra v1">
+  <meta property="og:description" content="Every Netra v1 route for Paper and Velocity: request examples, response payloads, parameters, fields, status codes and limits.">
+  <meta property="og:url" content="https://motaz-darawsha.github.io/netra-api-docs/api/index.html">
+  <meta property="og:site_name" content="Netra API documentation">
+  <meta property="og:image" content="https://motaz-darawsha.github.io/netra-api-docs/assets/brand/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="API reference — Netra v1">
+  <meta name="twitter:description" content="Every Netra v1 route for Paper and Velocity: request examples, response payloads, parameters, fields, status codes and limits.">
+  <meta name="twitter:image" content="https://motaz-darawsha.github.io/netra-api-docs/assets/brand/og.png">
+  <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/instrument-serif-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/inter-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('is-ready')},1100)</script>
+  <script defer src="../assets/site.js"></script>
+</head>
+<body data-lang="en" data-page="api">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="promo"><div class="wrap promo__inner"><span class="promo__dot" aria-hidden="true"></span><span>Netra 1.0.0 is a limited preview, not a production release.</span><a href="../guide/#release">Read the release status <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></div></div>
+  <header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="../" aria-label="Netra API">
+      <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2.5 16C7.2 9.2 11.7 6 16 6s8.8 3.2 13.5 10C24.8 22.8 20.3 26 16 26S7.2 22.8 2.5 16Z" stroke="currentColor" stroke-width="2.1"/><circle cx="16" cy="16" r="4.2" fill="#fa520f"/><circle cx="16" cy="16" r="1.4" fill="#fff8e0"/></svg>
+      <span class="brand__word">NETRA<b>_</b></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav__menu">
+        <li><a class="nav__link" href="../guide/">Guide</a></li>
+        <li><a class="nav__link" href="../api/" aria-current="page">API</a></li>
+        <li><a class="nav__link" href="../guide/#security">Security</a></li>
+        <li><a class="nav__link" href="https://github.com/motaz-darawsha/netra-api" rel="noopener">GitHub</a></li>
+      </ul>
+    </nav>
+    <div class="nav__actions">
+      <button class="nav__search" type="button" data-search-open aria-label="Search the documentation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg><span>Search</span><span class="kbd">⌘K</span>
+      </button>
+      <a class="nav__lang" href="../ar/api/" hreflang="ar" lang="ar" title="اقرأ بالعربية">العربية</a>
+      <button class="nav__toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-sheet" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="nav__sheet" id="nav-sheet" data-menu-sheet>
+    <ul>
+      <li><a href="../guide/">Guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+      <li><a href="../api/">API <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+      <li><a href="../guide/#security">Security <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+      <li><a href="https://github.com/motaz-darawsha/netra-api" rel="noopener">GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a></li>
+    </ul>
+    <div class="nav__sheet-foot">
+      <button class="btn btn--secondary" type="button" data-search-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg> Search</button>
+      <a class="btn btn--secondary" href="../ar/api/" hreflang="ar" lang="ar">العربية</a>
+    </div>
+  </div>
+</header>
+  <div class="scroll-progress" aria-hidden="true"><i data-progress></i></div>
+  <main id="main">
+  <section class="docs-hero"><div class="wrap docs-hero__inner">
+  <div>
+    <p class="eyebrow">API reference · v1</p>
+    <h1>Every route, every field.</h1>
+    <p class="docs-hero__lead">Choose an edition, then read the request and the exact response. Routes marked Both exist on Paper and Velocity. Routes marked Velocity return 404 on Paper, and the reverse is true for Paper-only routes.</p>
+    <p class="docs-hero__meta"><span>v1.0.0</span><span>Updated 2026-12-04</span><span>Apache-2.0</span></p>
+  </div>
+  <aside class="docs-hero__side" aria-label="At a glance">
+    <p><span>Editions</span><b dir="ltr">Paper / Velocity</b></p><p><span>Auth</span><b dir="ltr">Bearer</b></p><p><span>Methods</span><b dir="ltr">GET</b></p><p><span>Base ports</span><b dir="ltr">8765 / 8766</b></p>
+  </aside>
+</div></section>
+  <div class="wrap docs">
+    <aside class="sidebar" aria-label="On this page">
+  <div class="sidebar__group">
+    <p class="sidebar__title">Routes</p>
+    <ul><li><a href="#routes">All routes</a></li><li><a href="#group-core">Core routes</a></li><li><a href="#group-paper">Paper only</a></li><li><a href="#group-velocity">Velocity only</a></li><li><a href="#group-health">Health probes</a></li></ul>
+  </div><div class="sidebar__group">
+    <p class="sidebar__title">Contract</p>
+    <ul><li><a href="#envelope">The envelope</a></li><li><a href="#errors">Error reference</a></li><li><a href="#limits">Limits at a glance</a></li><li><a href="../guide/#authentication">Authentication</a></li></ul>
+  </div>
+  <div class="sidebar__note"><b>Try it locally</b>The API is loopback-only by default. Start a local server, then replace the base URL above.</div>
+</aside>
+    <div class="docs__main">
+      <details class="toc-mobile">
+  <summary>On this page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+  <ul><li><a href="#routes">All routes</a></li><li><a href="#group-core">Core routes</a></li><li><a href="#group-paper">Paper only</a></li><li><a href="#group-velocity">Velocity only</a></li><li><a href="#group-health">Health probes</a></li><li><a href="#envelope">The envelope</a></li><li><a href="#errors">Error reference</a></li><li><a href="#limits">Limits at a glance</a></li><li><a href="../guide/#authentication">Authentication</a></li></ul>
+</details>
+      <div class="prose" style="max-width:none">
+        <h2 id="routes">How to read this page</h2>
+        <p>The platform switch filters the page to one edition. Every example uses environment variables for the key, so the snippet never contains a credential. The base URL is editable and updates every request below it.</p>
+      </div>
+
+      <div class="platform" data-api-control>
+        <div class="platform__head">
+          <p class="platform__label">Edition</p>
+          <div class="pill-tabs" role="tablist" aria-label="Edition">
+            <button class="pill-tab" type="button" role="tab" aria-selected="true" data-api-platform="paper">Paper <span class="pill-tab__count">4</span></button>
+            <button class="pill-tab" type="button" role="tab" aria-selected="false" data-api-platform="velocity">Velocity <span class="pill-tab__count">7</span></button>
+          </div>
+          <span style="font-size:12px;color:var(--steel)" data-api-count>Showing Paper endpoints</span>
+        </div>
+        <div class="base-bar">
+          <label for="base-url">Base URL</label>
+          <input id="base-url" type="text" inputmode="url" spellcheck="false" value="http://127.0.0.1:8765" data-base-url>
+          <span style="font-size:11px;color:var(--steel)">Used in every request example on this page.</span>
+        </div>
+      </div>
+
+      <section class="m-playground" data-playground aria-labelledby="playground-title">
+        <div class="m-playground__head">
+          <div>
+            <p class="m-kicker">Simulated request</p>
+            <h2 class="m-playground__title" id="playground-title">Send a request without a server.</h2>
+          </div>
+          <span class="m-playground__badge"><span class="dot-live"></span>local preview</span>
+        </div>
+        <div class="m-playground__bar">
+          <span class="method method--get">GET</span>
+          <label class="sr-only" for="play-route">Route</label>
+          <select id="play-route" data-play-route></select>
+          <button class="btn btn--primary" type="button" data-play-send>Send request</button>
+          <span class="m-playground__base" data-play-base dir="ltr">http://127.0.0.1:8765</span>
+        </div>
+        <div class="m-playground__grid">
+          <div class="m-terminal" data-copy-scope>
+            <div class="m-terminal__bar"><span class="m-console__dots"><i></i><i></i><i></i></span><span>Request</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+            <pre dir="ltr"><code data-play-curl></code></pre>
+          </div>
+          <div class="m-terminal m-terminal--response" data-copy-scope>
+            <div class="m-terminal__bar"><span class="m-console__dots"><i></i><i></i><i></i></span><span>Response</span><span class="m-playground__status" data-play-status>Idle</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+            <pre dir="ltr"><code data-play-response>Press Send request to preview the payload.</code></pre>
+          </div>
+        </div>
+        <p class="m-playground__note">Simulated locally. Netra runs on your server; this page never calls a live API.</p>
+      </section>
+
+      <script type="application/json" id="playground-data">[{"id":"status","path":"/api/v1/status","platforms":["paper","velocity"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"edition":"PAPER","serverName":"survival","onlinePlayers":12,"maxPlayers":100}}},{"id":"players","path":"/api/v1/players?limit=2&offset=0","platforms":["paper","velocity"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"items":[{"uuid":"8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01","username":"Mira_"},{"uuid":"c9f0f895-fb98-4c1e-9a3a-6b7d2e8c4f12","username":"Karim_22"}],"pagination":{"limit":2,"offset":0,"total":12}}}},{"id":"player","path":"/api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01","platforms":["paper","velocity"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"uuid":"8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01","username":"Mira_"}}},{"id":"server","path":"/api/v1/server","platforms":["paper"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"name":"survival","implementation":"Paper","version":"1.21.11","javaVersion":"21.0.13.1"}}},{"id":"servers","path":"/api/v1/servers","platforms":["velocity"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"items":[{"name":"lobby","health":"ONLINE","pingMs":18,"checkedAt":"2026-12-04T19:42:02.007Z"},{"name":"survival","health":"ONLINE","pingMs":24,"checkedAt":"2026-12-04T19:42:02.043Z"},{"name":"creative","health":"STALE","pingMs":61,"checkedAt":"2026-12-04T19:41:31.512Z"}],"total":3}}},{"id":"server-detail","path":"/api/v1/servers/lobby","platforms":["velocity"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"name":"lobby","health":"ONLINE","pingMs":18,"checkedAt":"2026-12-04T19:42:02.007Z"}}},{"id":"server-players","path":"/api/v1/servers/lobby/players?limit=2&offset=0","platforms":["velocity"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"items":[{"uuid":"8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01","username":"Mira_","serverName":"lobby"},{"uuid":"a3d1c7e2-5f4b-4b8a-9c6d-2e1f0a9b8c77","username":"Samer","serverName":"lobby"}],"pagination":{"limit":2,"offset":0,"total":14}}}},{"id":"server-health","path":"/api/v1/servers/lobby/health","platforms":["velocity"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"name":"lobby","health":"ONLINE","pingMs":18,"checkedAt":"2026-12-04T19:42:02.007Z"}}},{"id":"health-live","path":"/health/live","platforms":["paper","velocity"],"auth":false,"body":{"status":"ok"}},{"id":"health-ready","path":"/health/ready","platforms":["paper","velocity"],"auth":false,"body":{"status":"ready"}}]</script>
+
+      <div id="api-groups">
+        <section class="api-group" id="group-core" data-group="core">
+            <h2>Core routes</h2>
+            <p class="callout">Available on both editions. The payload differs where noted.</p>
+            <article class="endpoint" id="status" data-platforms="paper velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/status</h3>
+        <p class="endpoint__summary">Server or network status in one snapshot.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--cream">Both editions</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">Returns the edition, the platform-reported name, the number of online players, and edition-specific totals. Paper adds maxPlayers. Velocity adds registeredServers and onlineServers. The numbers describe the snapshot at meta.observedAt, not the instant you read the response.</p>
+      
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>Request</span><code dir="ltr">GET /api/v1/status</code></p>
+    <div class="code-tabs" role="tablist" aria-label="Request">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-status-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-status-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-status-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-status-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/status</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/status&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-status-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/status</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/status&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-status-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/status</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/status&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>Response</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="Status">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-status">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="200" data-owner="status-status">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="401" data-owner="status-status">401</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="503" data-owner="status-status">503</button>
+          </div>
+          <div data-status-set="status-status">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;edition&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;PAPER&quot;</span>,
+    <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;survival&quot;</span>,
+    <span class="tok-key">&quot;onlinePlayers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">12</span>,
+    <span class="tok-key">&quot;maxPlayers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">100</span>
+  }
+}</code></pre>
+    <div class="response-panel__note">Paper. Velocity returns registeredServers and onlineServers instead of maxPlayers.</div>
+  </div></div><div data-status-panel="200" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;edition&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;VELOCITY&quot;</span>,
+    <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;proxy&quot;</span>,
+    <span class="tok-key">&quot;onlinePlayers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">37</span>,
+    <span class="tok-key">&quot;registeredServers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">4</span>,
+    <span class="tok-key">&quot;onlineServers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">3</span>
+  }
+}</code></pre>
+    <div class="response-panel__note">Velocity variant of the same route.</div>
+  </div></div><div data-status-panel="401" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">401 Unauthorized</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="503" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--5xx">503 Service Unavailable</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;NOT_READY&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;API is not ready.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>Response fields</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+      <tbody><tr><td>data.edition</td><td><code>PAPER | VELOCITY</code></td><td>Edition that produced the snapshot.</td></tr><tr><td>data.serverName</td><td><code>string</code></td><td>Name reported by the platform.</td></tr><tr><td>data.onlinePlayers</td><td><code>integer</code></td><td>Players in the current snapshot.</td></tr><tr><td>data.maxPlayers</td><td><code>integer?</code></td><td>Paper only. Omitted on Velocity.</td></tr><tr><td>data.registeredServers</td><td><code>integer</code></td><td>Velocity only. Registered backend count.</td></tr><tr><td>data.onlineServers</td><td><code>integer</code></td><td>Velocity only. Backends with cached ONLINE health.</td></tr></tbody>
+    </table></div>
+  </div>
+      <p class="endpoint__note">onlineServers counts backends whose most recent ping is ONLINE. It is not an application-health check.</p>
+    </div>
+  </article><article class="endpoint" id="players" data-platforms="paper velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/players</h3>
+        <p class="endpoint__summary">List online players with bounded pagination.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--cream">Both editions</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">Returns a page of currently online players. Each item carries a UUID and username; Velocity also names the backend the proxy currently associates with the player. Pagination is applied after any backend filter, and order is not guaranteed.</p>
+      <div class="params">
+    <h3>Parameters</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>In</th><th>Type</th><th>Required</th><th>Default</th><th>Description</th></tr></thead>
+      <tbody><tr><td>limit</td><td>query</td><td>integer</td><td>No</td><td><code>50</code></td><td>Page size, 1–100.</td></tr><tr><td>offset</td><td>query</td><td>integer</td><td>No</td><td><code>0</code></td><td>Items to skip, 0–100000.</td></tr></tbody>
+    </table></div>
+  </div>
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>Request</span><code dir="ltr">GET /api/v1/players?limit=2&amp;offset=0</code></p>
+    <div class="code-tabs" role="tablist" aria-label="Request">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-players-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-players-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-players-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-players-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/players?limit=2&amp;offset=0</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/players?limit=2&amp;offset=0&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-players-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/players?limit=2&amp;offset=0</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/players?limit=2&amp;offset=0&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-players-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/players?limit=2&amp;offset=0</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/players?limit=2&amp;offset=0&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>Response</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="Status">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-players">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="200" data-owner="status-players">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="400" data-owner="status-players">400</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="401" data-owner="status-players">401</button>
+          </div>
+          <div data-status-set="status-players">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;items&quot;</span><span class="tok-punc">:</span> [
+      {
+        <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>,
+        <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Mira_&quot;</span>
+      },
+      {
+        <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;c9f0f895-fb98-4c1e-9a3a-6b7d2e8c4f12&quot;</span>,
+        <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Karim_22&quot;</span>
+      }
+    ],
+    <span class="tok-key">&quot;pagination&quot;</span><span class="tok-punc">:</span> {
+      <span class="tok-key">&quot;limit&quot;</span><span class="tok-punc">:</span> <span class="tok-num">2</span>,
+      <span class="tok-key">&quot;offset&quot;</span><span class="tok-punc">:</span> <span class="tok-num">0</span>,
+      <span class="tok-key">&quot;total&quot;</span><span class="tok-punc">:</span> <span class="tok-num">12</span>
+    }
+  }
+}</code></pre>
+    <div class="response-panel__note">Paper. No serverName on player items.</div>
+  </div></div><div data-status-panel="200" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;items&quot;</span><span class="tok-punc">:</span> [
+      {
+        <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>,
+        <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Mira_&quot;</span>,
+        <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>
+      },
+      {
+        <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;c9f0f895-fb98-4c1e-9a3a-6b7d2e8c4f12&quot;</span>,
+        <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Karim_22&quot;</span>,
+        <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;survival&quot;</span>
+      }
+    ],
+    <span class="tok-key">&quot;pagination&quot;</span><span class="tok-punc">:</span> {
+      <span class="tok-key">&quot;limit&quot;</span><span class="tok-punc">:</span> <span class="tok-num">2</span>,
+      <span class="tok-key">&quot;offset&quot;</span><span class="tok-punc">:</span> <span class="tok-num">0</span>,
+      <span class="tok-key">&quot;total&quot;</span><span class="tok-punc">:</span> <span class="tok-num">37</span>
+    }
+  }
+}</code></pre>
+    <div class="response-panel__note">Velocity. Items add the current backend name.</div>
+  </div></div><div data-status-panel="400" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">400 Bad Request</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;INVALID_REQUEST&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;limit is out of range.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="401" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">401 Unauthorized</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>Response fields</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+      <tbody><tr><td>data.items[].uuid</td><td><code>uuid</code></td><td>Player UUID.</td></tr><tr><td>data.items[].username</td><td><code>string</code></td><td>Current username, up to 64 characters.</td></tr><tr><td>data.items[].serverName</td><td><code>string?</code></td><td>Velocity only. Known current backend.</td></tr><tr><td>data.pagination</td><td><code>object</code></td><td>limit, offset and total after filtering.</td></tr></tbody>
+    </table></div>
+  </div>
+      <p class="endpoint__note">limit accepts 1–100 (default 50). offset accepts 0–100000 (default 0). Repeated or unknown query parameters return 400.</p>
+    </div>
+  </article><article class="endpoint" id="player" data-platforms="paper velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/players/{uuid}</h3>
+        <p class="endpoint__summary">Get one currently online player by UUID.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--cream">Both editions</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">Returns the player only while they are in the current snapshot. A player who logs off between snapshots may still appear for up to one refresh interval. An unknown or offline UUID returns 404; a malformed UUID returns 400.</p>
+      <div class="params">
+    <h3>Parameters</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>In</th><th>Type</th><th>Required</th><th>Default</th><th>Description</th></tr></thead>
+      <tbody><tr><td>uuid</td><td>path</td><td>uuid</td><td>Yes</td><td><code>—</code></td><td>Exact player UUID, hyphenated.</td></tr></tbody>
+    </table></div>
+  </div>
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>Request</span><code dir="ltr">GET /api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01</code></p>
+    <div class="code-tabs" role="tablist" aria-label="Request">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-player-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-player-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-player-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-player-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-player-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-player-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>Response</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="Status">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-player">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="200" data-owner="status-player">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="400" data-owner="status-player">400</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="404" data-owner="status-player">404</button>
+          </div>
+          <div data-status-set="status-player">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>,
+    <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Mira_&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="200" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>,
+    <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Mira_&quot;</span>,
+    <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>
+  }
+}</code></pre>
+    <div class="response-panel__note">Velocity variant.</div>
+  </div></div><div data-status-panel="400" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">400 Bad Request</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;INVALID_REQUEST&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Player UUID is invalid.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="404" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">404 Not Found</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;NOT_FOUND&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Resource not found.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>Response fields</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+      <tbody><tr><td>data.uuid</td><td><code>uuid</code></td><td>Player UUID.</td></tr><tr><td>data.username</td><td><code>string</code></td><td>Current username.</td></tr><tr><td>data.serverName</td><td><code>string?</code></td><td>Velocity only. Known current backend.</td></tr></tbody>
+    </table></div>
+  </div>
+      
+    </div>
+  </article>
+          </section><section class="api-group" id="group-paper" data-group="paper">
+            <h2>Paper only</h2>
+            <p class="callout">These routes return 404 on Velocity.</p>
+            <article class="endpoint" id="server" data-platforms="paper">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/server</h3>
+        <p class="endpoint__summary">Paper server metadata.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--dark">Paper only</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">Returns the server name, implementation, software version and Java version reported by Paper. This route exists only on the Paper edition; on Velocity the same path returns 404.</p>
+      
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>Request</span><code dir="ltr">GET /api/v1/server</code></p>
+    <div class="code-tabs" role="tablist" aria-label="Request">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-server-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-server-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-server-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-server-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/server</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/server&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-server-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/server</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/server&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-server-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/server</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/server&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>Response</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="Status">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-server">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="401" data-owner="status-server">401</button>
+          </div>
+          <div data-status-set="status-server">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;name&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;survival&quot;</span>,
+    <span class="tok-key">&quot;implementation&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Paper&quot;</span>,
+    <span class="tok-key">&quot;version&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;1.21.11&quot;</span>,
+    <span class="tok-key">&quot;javaVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;21.0.13.1&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="401" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">401 Unauthorized</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>Response fields</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+      <tbody><tr><td>data.name</td><td><code>string</code></td><td>Server name from Paper.</td></tr><tr><td>data.implementation</td><td><code>string</code></td><td>Always Paper on this route.</td></tr><tr><td>data.version</td><td><code>string</code></td><td>Platform software version.</td></tr><tr><td>data.javaVersion</td><td><code>string</code></td><td>JVM version string.</td></tr></tbody>
+    </table></div>
+  </div>
+      
+    </div>
+  </article>
+          </section><section class="api-group" id="group-velocity" data-group="velocity">
+            <h2>Velocity only</h2>
+            <p class="callout">These routes return 404 on Paper.</p>
+            <article class="endpoint" id="servers" data-platforms="velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/servers</h3>
+        <p class="endpoint__summary">List registered Velocity backends.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--orange">Velocity only</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">Returns every backend registered in the proxy, with cached ping health. Names come from Velocity's registry; backend addresses are never returned. The list is a snapshot, not a live query of each server.</p>
+      
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>Request</span><code dir="ltr">GET /api/v1/servers</code></p>
+    <div class="code-tabs" role="tablist" aria-label="Request">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-servers-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-servers-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-servers-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-servers-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/servers&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-servers-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/servers&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-servers-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/servers&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>Response</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="Status">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-servers">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="401" data-owner="status-servers">401</button>
+          </div>
+          <div data-status-set="status-servers">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;items&quot;</span><span class="tok-punc">:</span> [
+      {
+        <span class="tok-key">&quot;name&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>,
+        <span class="tok-key">&quot;health&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;ONLINE&quot;</span>,
+        <span class="tok-key">&quot;pingMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">18</span>,
+        <span class="tok-key">&quot;checkedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:02.007Z&quot;</span>
+      },
+      {
+        <span class="tok-key">&quot;name&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;survival&quot;</span>,
+        <span class="tok-key">&quot;health&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;ONLINE&quot;</span>,
+        <span class="tok-key">&quot;pingMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">24</span>,
+        <span class="tok-key">&quot;checkedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:02.043Z&quot;</span>
+      },
+      {
+        <span class="tok-key">&quot;name&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;creative&quot;</span>,
+        <span class="tok-key">&quot;health&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;STALE&quot;</span>,
+        <span class="tok-key">&quot;pingMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">61</span>,
+        <span class="tok-key">&quot;checkedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:41:31.512Z&quot;</span>
+      }
+    ],
+    <span class="tok-key">&quot;total&quot;</span><span class="tok-punc">:</span> <span class="tok-num">3</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="401" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">401 Unauthorized</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>Response fields</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+      <tbody><tr><td>data.items[].name</td><td><code>string</code></td><td>Registered backend name, 1–64 safe characters.</td></tr><tr><td>data.items[].health</td><td><code>UNKNOWN | ONLINE | OFFLINE | STALE</code></td><td>Cached ping health.</td></tr><tr><td>data.items[].pingMs</td><td><code>integer?</code></td><td>Last measured ping, or null.</td></tr><tr><td>data.items[].checkedAt</td><td><code>timestamp?</code></td><td>When the ping was checked, or null.</td></tr><tr><td>data.total</td><td><code>integer</code></td><td>Registered backend count.</td></tr></tbody>
+    </table></div>
+  </div>
+      <p class="endpoint__note">ONLINE means the most recent scheduled server-list ping succeeded. It is not proof that the backend application is healthy.</p>
+    </div>
+  </article><article class="endpoint" id="server-detail" data-platforms="velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/servers/{serverName}</h3>
+        <p class="endpoint__summary">Get one registered backend.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--orange">Velocity only</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">Returns the registered backend and its cached health. The name must match ^[A-Za-z0-9_-]{1,64}$. An unknown backend returns 404. The response is identical to the health route.</p>
+      <div class="params">
+    <h3>Parameters</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>In</th><th>Type</th><th>Required</th><th>Default</th><th>Description</th></tr></thead>
+      <tbody><tr><td>serverName</td><td>path</td><td>string</td><td>Yes</td><td><code>—</code></td><td>Registered backend name.</td></tr></tbody>
+    </table></div>
+  </div>
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>Request</span><code dir="ltr">GET /api/v1/servers/lobby</code></p>
+    <div class="code-tabs" role="tablist" aria-label="Request">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-server-detail-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-server-detail-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-server-detail-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-server-detail-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/servers/lobby&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-server-detail-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/servers/lobby&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-server-detail-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/servers/lobby&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>Response</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="Status">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-server-detail">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="404" data-owner="status-server-detail">404</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="401" data-owner="status-server-detail">401</button>
+          </div>
+          <div data-status-set="status-server-detail">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;name&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>,
+    <span class="tok-key">&quot;health&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;ONLINE&quot;</span>,
+    <span class="tok-key">&quot;pingMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">18</span>,
+    <span class="tok-key">&quot;checkedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:02.007Z&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="404" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">404 Not Found</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;NOT_FOUND&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Resource not found.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="401" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">401 Unauthorized</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>Response fields</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+      <tbody><tr><td>data.name</td><td><code>string</code></td><td>Backend name.</td></tr><tr><td>data.health</td><td><code>enum</code></td><td>Cached ping health.</td></tr><tr><td>data.pingMs</td><td><code>integer?</code></td><td>Last ping in milliseconds, or null.</td></tr><tr><td>data.checkedAt</td><td><code>timestamp?</code></td><td>Last ping timestamp, or null.</td></tr></tbody>
+    </table></div>
+  </div>
+      
+    </div>
+  </article><article class="endpoint" id="server-players" data-platforms="velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/servers/{serverName}/players</h3>
+        <p class="endpoint__summary">List proxy-connected players on one backend.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--orange">Velocity only</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">Filters the proxy's online-player snapshot by the backend currently associated with each player, then paginates. With no players on that backend the page is empty and total is 0. An unknown backend returns 404.</p>
+      <div class="params">
+    <h3>Parameters</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>In</th><th>Type</th><th>Required</th><th>Default</th><th>Description</th></tr></thead>
+      <tbody><tr><td>serverName</td><td>path</td><td>string</td><td>Yes</td><td><code>—</code></td><td>Registered backend name.</td></tr><tr><td>limit</td><td>query</td><td>integer</td><td>No</td><td><code>50</code></td><td>Page size, 1–100.</td></tr><tr><td>offset</td><td>query</td><td>integer</td><td>No</td><td><code>0</code></td><td>Items to skip, 0–100000.</td></tr></tbody>
+    </table></div>
+  </div>
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>Request</span><code dir="ltr">GET /api/v1/servers/lobby/players?limit=2&amp;offset=0</code></p>
+    <div class="code-tabs" role="tablist" aria-label="Request">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-server-players-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-server-players-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-server-players-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-server-players-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby/players?limit=2&amp;offset=0</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/servers/lobby/players?limit=2&amp;offset=0&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-server-players-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby/players?limit=2&amp;offset=0</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/servers/lobby/players?limit=2&amp;offset=0&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-server-players-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby/players?limit=2&amp;offset=0</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/servers/lobby/players?limit=2&amp;offset=0&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>Response</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="Status">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-server-players">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="404" data-owner="status-server-players">404</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="401" data-owner="status-server-players">401</button>
+          </div>
+          <div data-status-set="status-server-players">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;items&quot;</span><span class="tok-punc">:</span> [
+      {
+        <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>,
+        <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Mira_&quot;</span>,
+        <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>
+      },
+      {
+        <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;a3d1c7e2-5f4b-4b8a-9c6d-2e1f0a9b8c77&quot;</span>,
+        <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Samer&quot;</span>,
+        <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>
+      }
+    ],
+    <span class="tok-key">&quot;pagination&quot;</span><span class="tok-punc">:</span> {
+      <span class="tok-key">&quot;limit&quot;</span><span class="tok-punc">:</span> <span class="tok-num">2</span>,
+      <span class="tok-key">&quot;offset&quot;</span><span class="tok-punc">:</span> <span class="tok-num">0</span>,
+      <span class="tok-key">&quot;total&quot;</span><span class="tok-punc">:</span> <span class="tok-num">14</span>
+    }
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="404" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">404 Not Found</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;NOT_FOUND&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Resource not found.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="401" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">401 Unauthorized</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>Response fields</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+      <tbody><tr><td>data.items[].uuid</td><td><code>uuid</code></td><td>Player UUID.</td></tr><tr><td>data.items[].username</td><td><code>string</code></td><td>Current username.</td></tr><tr><td>data.items[].serverName</td><td><code>string</code></td><td>The filtered backend name.</td></tr><tr><td>data.pagination</td><td><code>object</code></td><td>limit, offset, total for this backend.</td></tr></tbody>
+    </table></div>
+  </div>
+      <p class="endpoint__note">A player is counted on one backend at a time, based on the proxy's current association.</p>
+    </div>
+  </article><article class="endpoint" id="server-health" data-platforms="velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/servers/{serverName}/health</h3>
+        <p class="endpoint__summary">Get cached backend ping health.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--orange">Velocity only</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">Returns the same four fields as the backend route: name, health, pingMs and checkedAt. Health becomes STALE when the last check is older than max(30 seconds, three ping intervals). A successful ping is not a full application-health guarantee.</p>
+      <div class="params">
+    <h3>Parameters</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>In</th><th>Type</th><th>Required</th><th>Default</th><th>Description</th></tr></thead>
+      <tbody><tr><td>serverName</td><td>path</td><td>string</td><td>Yes</td><td><code>—</code></td><td>Registered backend name.</td></tr></tbody>
+    </table></div>
+  </div>
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>Request</span><code dir="ltr">GET /api/v1/servers/lobby/health</code></p>
+    <div class="code-tabs" role="tablist" aria-label="Request">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-server-health-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-server-health-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-server-health-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-server-health-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby/health</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/servers/lobby/health&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-server-health-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby/health</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/servers/lobby/health&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-server-health-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby/health</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/servers/lobby/health&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>Response</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="Status">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-server-health">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="404" data-owner="status-server-health">404</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="401" data-owner="status-server-health">401</button>
+          </div>
+          <div data-status-set="status-server-health">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;name&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>,
+    <span class="tok-key">&quot;health&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;ONLINE&quot;</span>,
+    <span class="tok-key">&quot;pingMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">18</span>,
+    <span class="tok-key">&quot;checkedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:02.007Z&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="404" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">404 Not Found</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;NOT_FOUND&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Resource not found.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="401" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">401 Unauthorized</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>Response fields</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+      <tbody><tr><td>data.name</td><td><code>string</code></td><td>Backend name.</td></tr><tr><td>data.health</td><td><code>enum</code></td><td>UNKNOWN, ONLINE, OFFLINE or STALE.</td></tr><tr><td>data.pingMs</td><td><code>integer?</code></td><td>Last ping, or null.</td></tr><tr><td>data.checkedAt</td><td><code>timestamp?</code></td><td>Last check, or null.</td></tr></tbody>
+    </table></div>
+  </div>
+      
+    </div>
+  </article>
+          </section><section class="api-group" id="group-health" data-group="health">
+            <h2>Health probes</h2>
+            <p class="callout">Unauthenticated. They return a single status field, not the meta envelope.</p>
+            <article class="endpoint" id="health-live" data-platforms="paper velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/health/live</h3>
+        <p class="endpoint__summary">Liveness probe. No authentication.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--cream">Both editions</span>
+    <span class="badge badge--outline">No auth</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">Answers as soon as the HTTP listener is serving. It reveals only one field and does not prove that a snapshot exists. Use it for process supervision, not for traffic readiness.</p>
+      
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>Request</span><code dir="ltr">GET /health/live</code></p>
+    <div class="code-tabs" role="tablist" aria-label="Request">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-health-live-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-health-live-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-health-live-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-health-live-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/health/live</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-str">&quot;{{BASE}}/health/live&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-health-live-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/health/live</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/health/live&quot;</span>, {
+  <span class="tok-key">headers</span>: {}
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-health-live-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/health/live</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/health/live&quot;</span>,
+    <span class="tok-key">headers</span>={},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json())</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>Response</span><span>JSON</span></p>
+          <div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;status&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;ok&quot;</span>
+}</code></pre>
+    
+  </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>Response fields</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+      <tbody><tr><td>status</td><td><code>ok</code></td><td>Constant when the listener is alive.</td></tr></tbody>
+    </table></div>
+  </div>
+      
+    </div>
+  </article><article class="endpoint" id="health-ready" data-platforms="paper velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/health/ready</h3>
+        <p class="endpoint__summary">Snapshot readiness probe. No authentication.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--cream">Both editions</span>
+    <span class="badge badge--outline">No auth</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">Returns ready only after the first immutable snapshot exists. Before that it returns 503 with not_ready. The probe is unauthenticated and intentionally minimal.</p>
+      
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>Request</span><code dir="ltr">GET /health/ready</code></p>
+    <div class="code-tabs" role="tablist" aria-label="Request">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-health-ready-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-health-ready-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-health-ready-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-health-ready-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/health/ready</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-str">&quot;{{BASE}}/health/ready&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-health-ready-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/health/ready</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/health/ready&quot;</span>, {
+  <span class="tok-key">headers</span>: {}
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-health-ready-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/health/ready</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/health/ready&quot;</span>,
+    <span class="tok-key">headers</span>={},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json())</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>Response</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="Status">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-health-ready">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="503" data-owner="status-health-ready">503</button>
+          </div>
+          <div data-status-set="status-health-ready">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;status&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;ready&quot;</span>
+}</code></pre>
+    
+  </div></div><div data-status-panel="503" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--5xx">503 Service Unavailable</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;status&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;not_ready&quot;</span>
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>Response fields</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+      <tbody><tr><td>status</td><td><code>ready | not_ready</code></td><td>Snapshot availability.</td></tr></tbody>
+    </table></div>
+  </div>
+      
+    </div>
+  </article>
+          </section>
+      </div>
+
+      <section class="api-group" id="errors" data-group="errors">
+        <h2>Error reference</h2>
+        <p>One error shape for every failure. The request ID is opaque; use it to correlate a client failure with server logs.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+          <tbody><tr><td><code>error.code</code></td><td><code>string</code></td><td>Stable machine-readable code.</td></tr><tr><td><code>error.message</code></td><td><code>string</code></td><td>Generic description. It never includes secrets or stack traces.</td></tr><tr><td><code>error.requestId</code></td><td><code>uuid</code></td><td>Opaque identifier for this response.</td></tr></tbody>
+        </table></div>
+        <div class="grid grid--2" style="margin-top:24px">
+          <div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--4xx">400</span><code style="font-size:11px;color:var(--primary-deep)">INVALID_REQUEST</code></div>
+            <p class="card__text" style="margin-bottom:14px">A query or path parameter is invalid, repeated or unknown.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--4xx">400 Bad Request</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;INVALID_REQUEST&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;limit is out of range.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div><div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--4xx">401</span><code style="font-size:11px;color:var(--primary-deep)">UNAUTHORIZED</code></div>
+            <p class="card__text" style="margin-bottom:14px">The bearer token is missing or invalid.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--4xx">401 Unauthorized</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div><div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--4xx">404</span><code style="font-size:11px;color:var(--primary-deep)">NOT_FOUND</code></div>
+            <p class="card__text" style="margin-bottom:14px">The route, player UUID or backend name does not exist.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--4xx">404 Not Found</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;NOT_FOUND&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Resource not found.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div><div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--4xx">405</span><code style="font-size:11px;color:var(--primary-deep)">METHOD_NOT_ALLOWED</code></div>
+            <p class="card__text" style="margin-bottom:14px">The method is not GET. The response carries Allow: GET.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--4xx">405 Method Not Allowed</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;METHOD_NOT_ALLOWED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Only GET is allowed.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div><div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--4xx">413</span><code style="font-size:11px;color:var(--primary-deep)">REQUEST_TOO_LARGE</code></div>
+            <p class="card__text" style="margin-bottom:14px">The request target, headers or body exceeds the accepted limit.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--4xx">413 Payload Too Large</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;REQUEST_TOO_LARGE&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Request limits exceeded.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div><div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--4xx">429</span><code style="font-size:11px;color:var(--primary-deep)">RATE_LIMITED</code></div>
+            <p class="card__text" style="margin-bottom:14px">The authenticated rate limit is exhausted. Retry-After: 1.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--4xx">429 Too Many Requests</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;RATE_LIMITED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Request rate limit exceeded.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div><div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--5xx">500</span><code style="font-size:11px;color:var(--primary-deep)">INTERNAL_ERROR</code></div>
+            <p class="card__text" style="margin-bottom:14px">An unexpected internal error. Details are not disclosed.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--5xx">500 Internal Server Error</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;INTERNAL_ERROR&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;An internal error occurred.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div><div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--5xx">503</span><code style="font-size:11px;color:var(--primary-deep)">NOT_READY</code></div>
+            <p class="card__text" style="margin-bottom:14px">The first snapshot is not available yet.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--5xx">503 Service Unavailable</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;NOT_READY&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;API is not ready.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="api-group" id="limits" data-group="limits">
+        <h2>Limits at a glance</h2>
+        <div class="status-grid">
+          <div class="status-item"><code>Page size</code><span>1–100 items</span></div><div class="status-item"><code>Offset</code><span>0–100000</span></div><div class="status-item"><code>Rate</code><span>30 req/s · burst 60</span></div><div class="status-item"><code>Connections</code><span>128</span></div><div class="status-item"><code>Request target</code><span>2048 chars</span></div><div class="status-item"><code>Query string</code><span>1024 chars</span></div><div class="status-item"><code>Headers</code><span>64</span></div><div class="status-item"><code>Request timeout</code><span>10 s</span></div>
+        </div>
+      </section>
+
+      <section class="api-group" id="envelope" data-group="envelope">
+        <h2>The envelope</h2>
+        <p>Every authenticated success returns meta and data. data is route-specific; meta is always the same five fields.</p>
+        <div class="codeblock " data-copy-scope>
+  <div class="codeblock__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="codeblock__label">Success envelope</span><button class="copy" type="button" data-copy aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+  <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;edition&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;PAPER&quot;</span>,
+    <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;survival&quot;</span>,
+    <span class="tok-key">&quot;onlinePlayers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">12</span>,
+    <span class="tok-key">&quot;maxPlayers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">100</span>
+  }
+}</code></pre>
+</div>
+      </section>
+
+      <div class="feedback" data-feedback>
+    <div class="feedback__copy"><strong>Was this page helpful?</strong><span>One click. No account, no form.</span></div>
+    <div class="feedback__actions" data-feedback-actions>
+      <button class="feedback__btn" type="button" data-feedback-value="yes">Yes</button>
+      <button class="feedback__btn" type="button" data-feedback-value="no">No</button>
+    </div>
+    <p class="feedback__thanks" data-feedback-thanks hidden>Thanks. Your answer stays in this browser.</p>
+  </div>
+    </div>
+  </div>
+</main>
+  <div class="sunset" aria-hidden="true"></div>
+  <footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../">
+          <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2.5 16C7.2 9.2 11.7 6 16 6s8.8 3.2 13.5 10C24.8 22.8 20.3 26 16 26S7.2 22.8 2.5 16Z" stroke="currentColor" stroke-width="2.1"/><circle cx="16" cy="16" r="4.2" fill="#fa520f"/><circle cx="16" cy="16" r="1.4" fill="#fff8e0"/></svg>
+          <span class="brand__word">NETRA<b>_</b></span>
+        </a>
+        <p class="footer__blurb">A read-only REST API for Paper servers and Velocity proxies. Built as a Netra plugin, documented in English and Arabic.</p>
+      </div>
+      <div class="footer__col">
+        <h3>Documentation</h3>
+        <ul>
+          <li><a href="../guide/">Guide</a></li>
+          <li><a href="../api/">API reference</a></li>
+          <li><a href="../guide/#compatibility">Compatibility</a></li>
+          <li><a href="../guide/#release">Release status</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>Project</h3>
+        <ul>
+          <li><a href="https://github.com/motaz-darawsha/netra-api" rel="noopener">Source repository</a></li>
+          <li><a href="https://github.com/motaz-darawsha/netra-api/issues" rel="noopener">Issues</a></li>
+          <li><a href="https://github.com/motaz-darawsha/netra-api/security/advisories" rel="noopener">Security advisories</a></li>
+          <li><a href="https://github.com/motaz-darawsha/netra-api-docs" rel="noopener">Docs source</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="https://github.com/motaz-darawsha/netra-api/blob/main/LICENSE" rel="noopener">Apache-2.0</a></li>
+          <li><a href="../guide/#security">Security model</a></li>
+          <li><a href="https://github.com/motaz-darawsha/netra-api-docs/blob/main/DESIGN.md" rel="noopener">Design system</a></li>
+          <li><a href="../api/#errors">Error reference</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Netra · Documentation and code.</span>
+      <span>Photographs via Unsplash · Illustrations via <a href="https://kitbitz.art" rel="noopener">Kitbitz</a> (CC0)</span>
+      <span>Netra is not affiliated with PaperMC, Velocity or Mojang.</span>
+      <span class="footer__license"><i aria-hidden="true"></i> Apache-2.0</span>
+    </div>
+  </div>
+</footer>
+  <dialog class="search-dialog" data-search-dialog aria-label="Search the documentation">
+  <div class="search-dialog__box">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+    <input class="search-dialog__input" type="search" autocomplete="off" spellcheck="false" placeholder="Search routes, fields and guides…" aria-label="Search the documentation" data-search-input>
+    <button class="search-dialog__close" type="button" data-search-close>Esc</button>
+  </div>
+  <div class="search-dialog__results" data-search-results>
+    <p class="search-dialog__hint">Type a route, a field or a topic.</p>
+  </div>
+  <div class="search-dialog__foot"><span><kbd>↑</kbd> <kbd>↓</kbd> to move</span><span><kbd>↵</kbd> to open</span><span><kbd>esc</kbd> to close</span></div>
+</dialog>
+  <script type="application/json" id="search-data">[{"p":"Overview","t":"Your network, as JSON.","d":"Status, online players and registered backends from your Minecraft servers. One bearer token, bounded responses, and a freshness field on every payload.","h":"../index.html#top","k":"overview api rest paper velocity json"},{"p":"Overview","t":"Two editions, one contract.","d":"Paper answers for one server. Velocity answers for the proxy and every backend it knows. The response envelope is identical, so clients can switch edition without changing their parser.","h":"../index.html#editions","k":"paper velocity editions port 8765 8766"},{"p":"Overview","t":"See the shape of a response.","d":"Every successful response carries the same meta block and a route-specific data object. Switch routes to see the request and the exact payload.","h":"../index.html#preview","k":"request response status players health json"},{"p":"Overview","t":"What every response promises.","d":"Freshness is part of the contract, not an afterthought. Every payload tells you when the platform was observed, when the response was generated, and how old the data is.","h":"../index.html#envelope","k":"meta observedAt generatedAt dataAgeMs freshness stale"},{"p":"Overview","t":"Read-only is the feature.","d":"There is no remote administration surface to disable, because none was built. The API exposes presence, not control.","h":"../index.html#read-only","k":"security read-only bearer ip write"},{"p":"Overview","t":"Start in three steps.","d":"Install the artifact for your platform, read the generated key, and send one authenticated request. The listener stays on loopback until you put a TLS proxy in front of it.","h":"../index.html#start","k":"install quick start curl key bearer"},{"p":"Guide","t":"Install Netra, then read one key.","d":"Two artifacts, two ports, one authentication model. The API is read-only from the first request, and the listener stays on loopback until you put a TLS proxy in front of it.","h":"../guide/#","k":"install guide authentication key listener"},{"p":"Guide","t":"What you need","d":"Netra ships separate artifacts for Paper and Velocity. Install only the one that matches the platform you run. Mixing them is not supported, and Folia or Purpur compatibility is not claimed.","h":"../guide/#requirements","k":"What you need"},{"p":"Guide","t":"Install the artifact","d":"Place the jar in the platform's plugins/ directory and start the server or proxy once. The plugin creates its data directory, writes a default configuration, starts the listener, and generates an API key on first successful startup.","h":"../guide/#install","k":"Install"},{"p":"Guide","t":"Authenticate with one bearer key","d":"Every /api/v1/** request needs the header Authorization: Bearer &lt;API_KEY&gt;. The key is an opaque 256-bit random token generated locally. It is not a Minecraft account, a Velocity forwarding secret, or a JWT.","h":"../guide/#authentication","k":"Authentication"},{"p":"Guide","t":"Send your first request","d":"Read the key into an environment variable so it never appears in shell history as a literal. The health probes are unauthenticated, so start there if you only want to confirm the listener is alive.","h":"../guide/#first-request","k":"First request"},{"p":"Guide","t":"Operate the listener","d":"The default bind address is 127.0.0.1. That is intentional: the API is designed to sit behind a local reverse proxy, a private network or a firewall, not directly on the public internet.","h":"../guide/#listener","k":"The listener"},{"p":"Guide","t":"Understand the response envelope","d":"Successful /api/v1/** responses have two top-level keys: meta and data. The health probes are the exception: they return a single status field and no envelope.","h":"../guide/#responses","k":"Response model"},{"p":"Guide","t":"Errors and limits","d":"Errors use one shape: { \"error\": { \"code\", \"message\", \"requestId\" } }. The message is generic on purpose. The request ID is opaque and useful when correlating a client failure with server logs.","h":"../guide/#errors","k":"Errors and limits"},{"p":"Guide","t":"Compatibility and evidence","d":"This matrix records what was actually built and run on 2026-12-02. It is not a promise that every patch release in a line works. Folia and Purpur are not claimed.","h":"../guide/#compatibility","k":"Compatibility"},{"p":"Guide","t":"Release status: not ready","d":"The release gate remains NOT READY. The clean build and hosted CI passed, but that does not close the integration and security gaps. Do not describe Netra as production-ready, and do not expose it to untrusted networks.","h":"../guide/#release","k":"Release status"},{"p":"Guide","t":"Security model","d":"Netra is a read-only presence API. It exposes online identity and backend names, never control. There is no write route, no remote admin route and no chat, inventory, world or permission data.","h":"../guide/#security","k":"Security"},{"p":"API reference","t":"Every route, every field.","d":"Choose an edition, then read the request and the exact response. Routes marked Both exist on Paper and Velocity. Routes marked Velocity return 404 on Paper, and the reverse is true for Paper-only routes.","h":"../api/#","k":"api reference routes fields"},{"p":"API reference","t":"GET /api/v1/status","d":"Server or network status in one snapshot.","h":"../api/#status","k":"/api/v1/status core paper velocity"},{"p":"API reference","t":"GET /api/v1/players","d":"List online players with bounded pagination.","h":"../api/#players","k":"/api/v1/players core paper velocity"},{"p":"API reference","t":"GET /api/v1/players/{uuid}","d":"Get one currently online player by UUID.","h":"../api/#player","k":"/api/v1/players/{uuid} core paper velocity"},{"p":"API reference","t":"GET /api/v1/server","d":"Paper server metadata.","h":"../api/#server","k":"/api/v1/server paper paper"},{"p":"API reference","t":"GET /api/v1/servers","d":"List registered Velocity backends.","h":"../api/#servers","k":"/api/v1/servers velocity velocity"},{"p":"API reference","t":"GET /api/v1/servers/{serverName}","d":"Get one registered backend.","h":"../api/#server-detail","k":"/api/v1/servers/{serverName} velocity velocity"},{"p":"API reference","t":"GET /api/v1/servers/{serverName}/players","d":"List proxy-connected players on one backend.","h":"../api/#server-players","k":"/api/v1/servers/{serverName}/players velocity velocity"},{"p":"API reference","t":"GET /api/v1/servers/{serverName}/health","d":"Get cached backend ping health.","h":"../api/#server-health","k":"/api/v1/servers/{serverName}/health velocity velocity"},{"p":"API reference","t":"GET /health/live","d":"Liveness probe. No authentication.","h":"../api/#health-live","k":"/health/live health paper velocity"},{"p":"API reference","t":"GET /health/ready","d":"Snapshot readiness probe. No authentication.","h":"../api/#health-ready","k":"/health/ready health paper velocity"},{"p":"API reference","t":"Error reference","d":"One error shape for every failure. The request ID is opaque; use it to correlate a client failure with server logs.","h":"../api/#errors","k":"errors status 401 404 429 500 503"},{"p":"API reference","t":"Limits at a glance","d":"Page size: 1–100 items · Offset: 0–100000 · Rate: 30 req/s · burst 60 · Connections: 128 · Request target: 2048 chars · Query string: 1024 chars · Headers: 64 · Request timeout: 10 s","h":"../api/#limits","k":"limits rate pagination"},{"p":"API reference","t":"The envelope","d":"Every authenticated success returns meta and data. data is route-specific; meta is always the same five fields.","h":"../api/#envelope","k":"meta envelope freshness"}]</script>
+  <script>window.__NETRA_LANG__="en";window.__NETRA_OTHER__="../ar/api/";window.__NETRA_BASE__="../assets/";</script>
+</body>
+</html>

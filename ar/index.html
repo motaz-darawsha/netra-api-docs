@@ -1,1 +1,576 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>توثيق Netra API | Netra API</title><meta name="description" content="واجهة REST للقراءة فقط لخوادم Minecraft المبنية على Paper وVelocity. ثبّت الإضافة المطابقة، وأبقِ المستمع خاصًا، واقرأ بيانات الخادم واللاعبين عبر عقدة مصادقة محدودة."><meta name="keywords" content="Netra API, Paper, Velocity, Minecraft, REST API"><meta name="robots" content="index,follow"><link rel="canonical" href="https://motaz-darawsha.github.io/netra-api-docs/ar/index.html"><link rel="alternate" hreflang="en" href="https://motaz-darawsha.github.io/netra-api-docs/index.html"><link rel="alternate" hreflang="ar" href="https://motaz-darawsha.github.io/netra-api-docs/ar/index.html"><link rel="alternate" hreflang="x-default" href="https://motaz-darawsha.github.io/netra-api-docs/index.html"><meta property="og:type" content="website"><meta property="og:title" content="توثيق Netra API | Netra API"><meta property="og:description" content="واجهة REST للقراءة فقط لخوادم Minecraft المبنية على Paper وVelocity. ثبّت الإضافة المطابقة، وأبقِ المستمع خاصًا، واقرأ بيانات الخادم واللاعبين عبر عقدة مصادقة محدودة."><meta property="og:url" content="https://motaz-darawsha.github.io/netra-api-docs/ar/index.html"><meta property="og:site_name" content="Netra API documentation"><meta property="og:image" content="https://motaz-darawsha.github.io/netra-api-docs/assets/netra-social.svg"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="توثيق Netra API | Netra API"><meta name="twitter:description" content="واجهة REST للقراءة فقط لخوادم Minecraft المبنية على Paper وVelocity. ثبّت الإضافة المطابقة، وأبقِ المستمع خاصًا، واقرأ بيانات الخادم واللاعبين عبر عقدة مصادقة محدودة."><meta name="twitter:image" content="https://motaz-darawsha.github.io/netra-api-docs/assets/netra-social.svg"><meta name="theme-color" content="#f5f5f7"><link rel="icon" href="https://motaz-darawsha.github.io/netra-api-docs/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="https://motaz-darawsha.github.io/netra-api-docs/assets/site.css"><script defer src="https://motaz-darawsha.github.io/netra-api-docs/assets/site.js"></script></head><body><a class="skip" href="#main">انتقل إلى المحتوى</a><div class="top"><nav class="nav" aria-label="التنقل الرئيسي"><a class="brand" href="https://motaz-darawsha.github.io/netra-api-docs/ar/index.html">Netra</a><div class="navlinks"><a href="index.html">الرئيسية</a><a href="install.html">التثبيت</a><a href="api.html">API</a><a href="security.html">الأمان</a><a href="compatibility.html">التوافق</a></div><div class="tools"><button class="pill" data-search-toggle aria-label="ابحث في التوثيق">⌕</button><input class="search" data-search type="search" placeholder="بحث" aria-label="ابحث في التوثيق"><a class="pill" href="../index.html" lang="en" dir="ltr">English</a></div><div class="search-results" data-results></div></nav></div><div id="main"><header class="hero"><div class="hero-inner"><h1>توثيق Netra API</h1><p>واجهة REST للقراءة فقط لخوادم Minecraft المبنية على Paper وVelocity. ثبّت الإضافة المطابقة، وأبقِ المستمع خاصًا، واقرأ بيانات الخادم واللاعبين عبر عقدة مصادقة محدودة.</p><div class="hero-actions"><a class="pill primary" href="install.html">ابدأ التوثيق</a><a class="pill" href="api.html">الإصدار 1.0.0 معاينة محدودة، وليس إعلانًا عن الجاهزية للإنتاج. لم تكتمل بعض اختبارات اللاعبين الفعليين واتصال الخوادم الخلفية والأمن والتحميل ومراجعة الاعتماديات. أبقِ الواجهة على loopback ما لم توفّر TLS وضوابط شبكة تديرها بنفسك.</a></div></div></header><section class="notice"><div class="notice-inner"><strong>توفّر Netra واجهة HTTP محدودة ومحمية من دون إدارة عن بُعد أو عمليات كتابة. يعرض Paper خادمًا واحدًا، بينما يعرض Velocity البروكسي والخوادم الخلفية المسجلة فيه.</strong><p>حالة الإصدار مهمة</p></div></section><main class="content"><div class="intro"><h2>الإصدار 1.0.0 معاينة محدودة، وليس إعلانًا عن الجاهزية للإنتاج. لم تكتمل بعض اختبارات اللاعبين الفعليين واتصال الخوادم الخلفية والأمن والتحميل ومراجعة الاعتماديات. أبقِ الواجهة على loopback ما لم توفّر TLS وضوابط شبكة تديرها بنفسك.</h2><p>تصفّح التوثيق</p></div><div class="grid"><article class="item" data-searchable><h3>التثبيت</h3><p>ابدأ من هنا</p><a href="install.html">اختر الإضافة للمنصة التي ستعمل عليها. تعمل إضافة Velocity على البروكسي، ولا تحتاج إلى تثبيتها على كل خادم Paper خلفي.</a></article><article class="item" data-searchable><h3>API</h3><p>التثبيت</p><a href="api.html">ابنِ ملف JAR المطابق أو احصل عليه، وضعه في مجلد الإضافات ثم أعد التشغيل. اقرأ مفتاح API محليًا.</a></article><article class="item" data-searchable><h3>الأمان</h3><p>عقد API</p><a href="security.html">كل الموارد المحمية ضمن /api/v1 وتتطلب Bearer. فحوص الصحة غير مصادق عليها ولا تكشف إلا حالة مختصرة.</a></article><article class="item" data-searchable><h3>التوافق</h3><p>الأمان</p><a href="compatibility.html">الربط الافتراضي loopback. مفتاح Bearer لا يشفّر الاتصال؛ استخدم وكيل TLS عكسيًا أو شبكة خاصة للعملاء البعيدين.</a></article></div><section class="section"><h2>اختبار سريع</h2><p>بعد التثبيت، افحص الجاهزية أولًا ثم استخدم المفتاح لمسار محمي.</p><pre class="code">curl http://127.0.0.1:8765/health/ready<br>curl -H "Authorization: Bearer $NETRA_API_KEY" http://127.0.0.1:8765/api/v1/status</pre><p><a href="api.html">اقرأ مرجع API</a></p></section></main></div><footer class="foot"><div class="foot-inner"><span>Netra API · Apache-2.0</span><span><a href="https://github.com/motaz-darawsha/netra-api">مستودع المصدر</a> · <a href="https://github.com/motaz-darawsha/netra-api-docs">مستودع التوثيق</a> · <a href="https://motaz-darawsha.github.io/netra-api-docs/SOURCES.html">المصادر والاعتمادات</a></span></div></footer></body></html>
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark" class="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Netra API — واجهة قراءة فقط لـ Paper وVelocity</title>
+  <meta name="description" content="حالة السيرفر واللاعبين المتصلين والسيرفرات الخلفية من سيرفرات ماينكرافت، بصيغة JSON للقراءة فقط. مفتاح واحد، ردود محدودة، وحقل حداثة في كل استجابة.">
+  <meta name="theme-color" content="#141110">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://motaz-darawsha.github.io/netra-api-docs/ar/index.html">
+  <link rel="alternate" hreflang="en" href="https://motaz-darawsha.github.io/netra-api-docs/index.html">
+  <link rel="alternate" hreflang="ar" href="https://motaz-darawsha.github.io/netra-api-docs/ar/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://motaz-darawsha.github.io/netra-api-docs/index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Netra API — واجهة قراءة فقط لـ Paper وVelocity">
+  <meta property="og:description" content="حالة السيرفر واللاعبين المتصلين والسيرفرات الخلفية من سيرفرات ماينكرافت، بصيغة JSON للقراءة فقط. مفتاح واحد، ردود محدودة، وحقل حداثة في كل استجابة.">
+  <meta property="og:url" content="https://motaz-darawsha.github.io/netra-api-docs/ar/index.html">
+  <meta property="og:site_name" content="Netra API documentation">
+  <meta property="og:image" content="https://motaz-darawsha.github.io/netra-api-docs/assets/brand/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Netra API — واجهة قراءة فقط لـ Paper وVelocity">
+  <meta name="twitter:description" content="حالة السيرفر واللاعبين المتصلين والسيرفرات الخلفية من سيرفرات ماينكرافت، بصيغة JSON للقراءة فقط. مفتاح واحد، ردود محدودة، وحقل حداثة في كل استجابة.">
+  <meta name="twitter:image" content="https://motaz-darawsha.github.io/netra-api-docs/assets/brand/og.png">
+  <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/noto-naskh-arabic-400-normal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/ibm-plex-sans-arabic-400-normal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('is-ready')},1100)</script>
+  <script defer src="../assets/site.js"></script>
+</head>
+<body data-lang="ar" data-page="home">
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <div class="promo"><div class="wrap promo__inner"><span class="promo__dot" aria-hidden="true"></span><span>Netra 1.0.0 معاينة محدودة، وليست إصدارًا للإنتاج.</span><a href="guide/#release">اقرأ حالة الإصدار <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></div></div>
+  <header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="./" aria-label="Netra API">
+      <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2.5 16C7.2 9.2 11.7 6 16 6s8.8 3.2 13.5 10C24.8 22.8 20.3 26 16 26S7.2 22.8 2.5 16Z" stroke="currentColor" stroke-width="2.1"/><circle cx="16" cy="16" r="4.2" fill="#fa520f"/><circle cx="16" cy="16" r="1.4" fill="#fff8e0"/></svg>
+      <span class="brand__word">NETRA<b>_</b></span>
+    </a>
+    <nav aria-label="التنقل الرئيسي">
+      <ul class="nav__menu">
+        <li><a class="nav__link" href="guide/">الدليل</a></li>
+        <li><a class="nav__link" href="api/">API</a></li>
+        <li><a class="nav__link" href="guide/#security">الأمان</a></li>
+        <li><a class="nav__link" href="https://github.com/motaz-darawsha/netra-api" rel="noopener">GitHub</a></li>
+      </ul>
+    </nav>
+    <div class="nav__actions">
+      <button class="nav__search" type="button" data-search-open aria-label="ابحث في التوثيق">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg><span>بحث</span><span class="kbd">⌘K</span>
+      </button>
+      <a class="nav__lang" href="../" hreflang="en" lang="en" title="Read in English">English</a>
+      <button class="nav__toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-sheet" aria-label="القائمة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="nav__sheet" id="nav-sheet" data-menu-sheet>
+    <ul>
+      <li><a href="guide/">الدليل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+      <li><a href="api/">API <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+      <li><a href="guide/#security">الأمان <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+      <li><a href="https://github.com/motaz-darawsha/netra-api" rel="noopener">GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a></li>
+    </ul>
+    <div class="nav__sheet-foot">
+      <button class="btn btn--secondary" type="button" data-search-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg> بحث</button>
+      <a class="btn btn--secondary" href="../" hreflang="en" lang="en">English</a>
+    </div>
+  </div>
+</header>
+  <div class="scroll-progress" aria-hidden="true"><i data-progress></i></div>
+  <main id="main">
+  <section class="m-hero" data-hero>
+    <div class="m-hero__media" aria-hidden="true">
+      <img class="m-hero__img" src="../assets/img/1464822759023-fed622ff2c3b.jpg" width="2400" height="1600" alt="" data-parallax-bg fetchpriority="high" decoding="async">
+      <div class="m-hero__grade"></div>
+      <div class="m-hero__haze"></div>
+      <div class="m-hero__sun"></div>
+      <div class="m-hero__mist m-hero__mist--one"></div>
+      <div class="m-hero__mist m-hero__mist--two"></div>
+      <div class="m-hero__grain"></div>
+      <div class="m-hero__fade"></div>
+    </div>
+
+    <div class="wrap m-hero__inner">
+      <div class="m-hero__copy">
+        <p class="m-eyebrow m-enter" style="--d:0ms"><span class="m-eyebrow__dot" aria-hidden="true"></span>واجهة REST للقراءة فقط · Paper + Velocity</p>
+        <h1 class="m-hero__title">
+          <span class="m-hero__line"><span style="transition-delay:0ms">شبكتك،</span></span><span class="m-hero__line"><span style="transition-delay:90ms">بصيغة JSON.</span></span>
+        </h1>
+        <p class="m-hero__lead m-enter" style="--d:280ms">حالة السيرفر واللاعبين المتصلين والسيرفرات الخلفية من سيرفرات ماينكرافت. مفتاح واحد، ردود محدودة، وحقل حداثة في كل استجابة.</p>
+        <div class="m-hero__actions m-enter" style="--d:360ms">
+          <a class="btn btn--dark" href="guide/">اقرأ الدليل <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+          <a class="btn btn--glass" href="api/">افتح مرجع API</a>
+        </div>
+        <ul class="m-hero__facts m-enter" style="--d:440ms">
+          <li class="m-fact"><span class="m-fact__num" data-count="8" data-suffix="">8</span><span class="m-fact__label">مسارات</span></li><li class="m-fact"><span class="m-fact__num" data-count="2" data-suffix="">2</span><span class="m-fact__label">نسختان</span></li><li class="m-fact"><span class="m-fact__num" data-count="0" data-suffix="">0</span><span class="m-fact__label">عمليات كتابة</span></li><li class="m-fact"><span class="m-fact__num" data-count="30" data-suffix="/ث">30/ث</span><span class="m-fact__label">حد المعدل</span></li>
+        </ul>
+      </div>
+
+      <div class="m-hero__side">
+        <div class="m-hero__halo" aria-hidden="true"></div>
+        <div class="m-console" data-tilt>
+          <div class="m-console__bar">
+            <span class="m-console__dots"><i></i><i></i><i></i></span>
+            <span>netra / status</span>
+            <span class="m-console__live"><span class="dot-live"></span>FRESH</span>
+          </div>
+          <div class="m-console__route"><span class="method method--get">GET</span><code dir="ltr">/api/v1/status</code><span class="m-console__ms">284 ms</span></div>
+          <pre class="m-console__code" dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;edition&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;PAPER&quot;</span>,
+    <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;survival&quot;</span>,
+    <span class="tok-key">&quot;onlinePlayers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">12</span>,
+    <span class="tok-key">&quot;maxPlayers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">100</span>
+  }
+}</code></pre>
+          <div class="m-console__foot"><span>200 OK</span><span>application/json</span><span>no-store</span></div>
+        </div>
+        <div class="m-float m-float--a"><span class="dot-live"></span>لقطة 2 ث</div>
+        <div class="m-float m-float--b">0 كتابة</div>
+        <div class="m-float m-float--c">30 req/s</div>
+      </div>
+    </div>
+
+    <a class="m-hero__scroll" href="#editions"><span>انزل إلى العقد</span><i aria-hidden="true"></i></a>
+  </section>
+
+  <div class="m-stripe" aria-hidden="true"></div>
+
+  <section class="m-rail" aria-label="ثمانية مسارات. غلاف واحد.">
+    <div class="wrap m-rail__inner">
+      <div class="m-rail__label"><span class="m-rail__pulse" aria-hidden="true"></span><strong>ثمانية مسارات. غلاف واحد.</strong><span>كل مسار أدناه يقبل GET فقط.</span></div>
+      <div class="m-rail__track" tabindex="0">
+        <a class="m-route" href="api/#status"><span class="method method--get">GET</span><code dir="ltr">/status</code></a><a class="m-route" href="api/#players"><span class="method method--get">GET</span><code dir="ltr">/players</code></a><a class="m-route" href="api/#player"><span class="method method--get">GET</span><code dir="ltr">/players/{uuid}</code></a><a class="m-route" href="api/#server"><span class="method method--get">GET</span><code dir="ltr">/server</code></a><a class="m-route" href="api/#servers"><span class="method method--get">GET</span><code dir="ltr">/servers</code></a><a class="m-route" href="api/#server-detail"><span class="method method--get">GET</span><code dir="ltr">/servers/{serverName}</code></a><a class="m-route" href="api/#server-players"><span class="method method--get">GET</span><code dir="ltr">/servers/{serverName}/players</code></a><a class="m-route" href="api/#server-health"><span class="method method--get">GET</span><code dir="ltr">/servers/{serverName}/health</code></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="m-section" id="editions">
+    <div class="wrap">
+      <header class="m-section__head m-reveal">
+        <p class="m-kicker">نسختان</p>
+        <h2 class="m-title">نسختان، عقد واحد.</h2>
+        <p class="m-lead">تجيب Paper عن سيرفر واحد. ويجيب Velocity عن الوكيل وكل سيرفر خلفي يعرفه. غلاف الاستجابة متطابق، لذا يمكن للعميل تبديل النسخة دون تغيير المحلّل.</p>
+      </header>
+      <div class="m-editions">
+        <article class="m-edition  m-reveal" style="--d:0ms">
+    <span class="m-edition__watermark" aria-hidden="true">01</span>
+    <div class="m-edition__top">
+      <span class="m-edition__no">01</span>
+      <span class="m-edition__port" dir="ltr">127.0.0.1:8765</span>
+    </div>
+    <h3 class="m-edition__name">Paper</h3>
+    <p class="m-edition__text">لسيرفر Paper مستقل. تأتي الحالة وبيانات السيرفر وقائمة اللاعبين من لقطة واحدة غير قابلة للتغيير تُحدَّث كل ثانيتين.</p>
+    <ul class="m-edition__routes" aria-label="Paper routes">
+      <li class="chip" dir="ltr">/status</li><li class="chip" dir="ltr">/server</li><li class="chip" dir="ltr">/players</li><li class="chip" dir="ltr">/players/{uuid}</li>
+    </ul>
+    <dl class="m-edition__meta">
+      <div><dt>المسارات</dt><dd>4</dd></div><div><dt>اللقطة</dt><dd>2 ث</dd></div><div><dt>الهوية</dt><dd>UUID + اسم المستخدم</dd></div><div><dt>مسارات الكتابة</dt><dd>0</dd></div>
+    </dl>
+    <a class="m-edition__link" href="api/?platform=paper">افتح مسارات Paper <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+  </article>
+        <article class="m-edition m-edition--cream m-reveal" style="--d:100ms">
+    <span class="m-edition__watermark" aria-hidden="true">02</span>
+    <div class="m-edition__top">
+      <span class="m-edition__no">02</span>
+      <span class="m-edition__port" dir="ltr">127.0.0.1:8766</span>
+    </div>
+    <h3 class="m-edition__name">Velocity</h3>
+    <p class="m-edition__text">لوكيل Velocity. يضيف السيرفرات الخلفية المسجلة وقوائم اللاعبين لكل سيرفر وحالة ping المخزنة. لا حاجة لإضافة Paper على السيرفرات الخلفية.</p>
+    <ul class="m-edition__routes" aria-label="Velocity routes">
+      <li class="chip" dir="ltr">/status</li><li class="chip" dir="ltr">/players</li><li class="chip" dir="ltr">/players/{uuid}</li><li class="chip" dir="ltr">/servers</li><li class="chip" dir="ltr">/servers/{name}</li><li class="chip" dir="ltr">/servers/{name}/players</li><li class="chip" dir="ltr">/servers/{name}/health</li>
+    </ul>
+    <dl class="m-edition__meta">
+      <div><dt>المسارات</dt><dd>7</dd></div><div><dt>اللقطة</dt><dd>2 ث</dd></div><div><dt>دورة ping</dt><dd>10 ث</dd></div><div><dt>مسارات الكتابة</dt><dd>0</dd></div>
+    </dl>
+    <a class="m-edition__link" href="api/?platform=velocity">افتح مسارات Velocity <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+  </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="m-band" data-parallax-scene>
+    <div class="m-band__media" aria-hidden="true"><img src="../assets/img/1470071459604-3b5ec3a7fe05.jpg" width="2400" height="1600" alt="" data-parallax-bg loading="lazy" decoding="async"></div>
+    <div class="m-band__shade"></div>
+    <div class="wrap m-band__inner">
+      <div class="m-band__copy m-reveal">
+        <p class="m-kicker m-kicker--light">نموذج اللقطة</p>
+        <h2 class="m-band__title"><span>توقّف عن الاستعلام.</span><span>اقرأ اللقطة.</span></h2>
+        <p class="m-band__lead">عمال HTTP لا يستدعون Paper أو Velocity أبدًا. يقرؤون لقطة واحدة غير قابلة للتغيير، فلا يعلّق بطء المنصة استجابة، ولا يعلّق اندفاع HTTP السيرفر.</p>
+      </div>
+      <div class="m-band__stats m-reveal" style="--d:120ms">
+        <div class="m-band__stat"><span class="m-band__num"><b data-count="2">2</b><i>ث</i></span><span>تحديث اللقطة</span></div><div class="m-band__stat"><span class="m-band__num"><b data-count="5">5</b><i>ث</i></span><span>قبل أن تصبح الحداثة STALE</span></div><div class="m-band__stat"><span class="m-band__num"><b data-count="0">0</b><i></i></span><span>مسارات كتابة لتأمينها</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="m-section m-section--cream" id="preview">
+    <div class="wrap">
+      <header class="m-section__head m-reveal">
+        <p class="m-kicker">طلب ← استجابة</p>
+        <h2 class="m-title">شاهد شكل الاستجابة.</h2>
+        <p class="m-lead">كل استجابة ناجحة تحمل غلاف meta نفسه وكائن data خاصًا بالمسار. بدّل المسار لترى الطلب والحمولة الدقيقة.</p>
+      </header>
+
+      <div class="m-preview m-reveal" data-preview>
+        <div class="m-preview__bar">
+          <div class="m-preview__tabs" role="tablist" aria-label="مسارات مثال">
+            <button class="m-preview__tab" type="button" role="tab" id="preview-tab-status" aria-controls="preview-panel-status" aria-selected="true" data-preview-tab="status"><span>الحالة</span><code dir="ltr">/api/v1/status</code></button><button class="m-preview__tab" type="button" role="tab" id="preview-tab-players" aria-controls="preview-panel-players" aria-selected="false" data-preview-tab="players"><span>اللاعبون</span><code dir="ltr">/api/v1/players?limit=2</code></button><button class="m-preview__tab" type="button" role="tab" id="preview-tab-health" aria-controls="preview-panel-health" aria-selected="false" data-preview-tab="health"><span>صحة خلفي</span><code dir="ltr">/api/v1/servers/lobby/health</code></button>
+          </div>
+          <span class="m-preview__badge"><span class="dot-live"></span>حمولة تجريبية</span>
+        </div>
+        <div class="m-preview__stage">
+          <div class="m-preview__panel is-active" id="preview-panel-status" role="tabpanel" aria-labelledby="preview-tab-status">
+    <div class="m-preview__split">
+      <div class="m-terminal" data-copy-scope>
+        <div class="m-terminal__bar"><span class="m-console__dots"><i></i><i></i><i></i></span><span>الطلب</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <pre dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/status&quot;</span></code></pre>
+      </div>
+      <div class="m-terminal m-terminal--response" data-copy-scope>
+        <div class="m-terminal__bar"><span class="m-console__dots"><i></i><i></i><i></i></span><span>الاستجابة · 200</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;edition&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;PAPER&quot;</span>,
+    <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;survival&quot;</span>,
+    <span class="tok-key">&quot;onlinePlayers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">12</span>,
+    <span class="tok-key">&quot;maxPlayers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">100</span>
+  }
+}</code></pre>
+        <div class="m-terminal__foot"><span class="dot-live"></span><span>FRESH · 284 ms · no-store</span></div>
+      </div>
+    </div>
+    <p class="m-preview__note">حمولة تجريبية · أوقات ثابتة</p>
+  </div><div class="m-preview__panel" id="preview-panel-players" role="tabpanel" aria-labelledby="preview-tab-players">
+    <div class="m-preview__split">
+      <div class="m-terminal" data-copy-scope>
+        <div class="m-terminal__bar"><span class="m-console__dots"><i></i><i></i><i></i></span><span>الطلب</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <pre dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/players?limit=2&amp;offset=0&quot;</span></code></pre>
+      </div>
+      <div class="m-terminal m-terminal--response" data-copy-scope>
+        <div class="m-terminal__bar"><span class="m-console__dots"><i></i><i></i><i></i></span><span>الاستجابة · 200</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;items&quot;</span><span class="tok-punc">:</span> [
+      {
+        <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>,
+        <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Mira_&quot;</span>
+      },
+      {
+        <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;c9f0f895-fb98-4c1e-9a3a-6b7d2e8c4f12&quot;</span>,
+        <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Karim_22&quot;</span>
+      }
+    ],
+    <span class="tok-key">&quot;pagination&quot;</span><span class="tok-punc">:</span> {
+      <span class="tok-key">&quot;limit&quot;</span><span class="tok-punc">:</span> <span class="tok-num">2</span>,
+      <span class="tok-key">&quot;offset&quot;</span><span class="tok-punc">:</span> <span class="tok-num">0</span>,
+      <span class="tok-key">&quot;total&quot;</span><span class="tok-punc">:</span> <span class="tok-num">12</span>
+    }
+  }
+}</code></pre>
+        <div class="m-terminal__foot"><span class="dot-live"></span><span>FRESH · 284 ms · no-store</span></div>
+      </div>
+    </div>
+    <p class="m-preview__note">حمولة تجريبية · أوقات ثابتة</p>
+  </div><div class="m-preview__panel" id="preview-panel-health" role="tabpanel" aria-labelledby="preview-tab-health">
+    <div class="m-preview__split">
+      <div class="m-terminal" data-copy-scope>
+        <div class="m-terminal__bar"><span class="m-console__dots"><i></i><i></i><i></i></span><span>الطلب</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <pre dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/servers/lobby/health&quot;</span></code></pre>
+      </div>
+      <div class="m-terminal m-terminal--response" data-copy-scope>
+        <div class="m-terminal__bar"><span class="m-console__dots"><i></i><i></i><i></i></span><span>الاستجابة · 200</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;name&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>,
+    <span class="tok-key">&quot;health&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;ONLINE&quot;</span>,
+    <span class="tok-key">&quot;pingMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">18</span>,
+    <span class="tok-key">&quot;checkedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:02.007Z&quot;</span>
+  }
+}</code></pre>
+        <div class="m-terminal__foot"><span class="dot-live"></span><span>FRESH · 284 ms · no-store</span></div>
+      </div>
+    </div>
+    <p class="m-preview__note">حمولة تجريبية · أوقات ثابتة</p>
+  </div>
+        </div>
+        <p class="m-preview__note">الأمثلة تستخدم أسماء خيالية وأوقاتًا ثابتة. الأرقام تصف لقطة، لا لحظة القراءة.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="m-section" id="envelope">
+    <div class="wrap m-split">
+      <div class="m-split__copy m-reveal">
+        <p class="m-kicker">الغلاف</p>
+        <h2 class="m-title">ما الذي تعد به كل استجابة.</h2>
+        <p class="m-lead">الحداثة جزء من العقد. مرّر على حقل لترى موقعه في الحمولة.</p>
+        <div class="m-fields" data-fields>
+          <button class="m-field" type="button" data-field-target="observedAt" aria-describedby="field-0">
+            <span class="m-field__key" dir="ltr">observedAt</span>
+            <span class="m-field__type">ISO-8601 UTC</span>
+            <span class="m-field__desc" id="field-0">وقت أخذ لقطة المنصة.</span>
+            <span class="m-field__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+          </button><button class="m-field" type="button" data-field-target="generatedAt" aria-describedby="field-1">
+            <span class="m-field__key" dir="ltr">generatedAt</span>
+            <span class="m-field__type">ISO-8601 UTC</span>
+            <span class="m-field__desc" id="field-1">وقت بناء استجابة HTTP هذه.</span>
+            <span class="m-field__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+          </button><button class="m-field" type="button" data-field-target="dataAgeMs" aria-describedby="field-2">
+            <span class="m-field__key" dir="ltr">dataAgeMs</span>
+            <span class="m-field__type">integer</span>
+            <span class="m-field__desc" id="field-2">المللي ثانية بين الرصد والاستجابة.</span>
+            <span class="m-field__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+          </button><button class="m-field" type="button" data-field-target="freshness" aria-describedby="field-3">
+            <span class="m-field__key" dir="ltr">freshness</span>
+            <span class="m-field__type">FRESH | STALE</span>
+            <span class="m-field__desc" id="field-3">تصبح STALE عندما تتجاوز اللقطة خمس ثوانٍ.</span>
+            <span class="m-field__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+          </button>
+        </div>
+        <p class="m-hint">أشر إلى حقل لتتبعه في الحمولة.</p>
+      </div>
+      <div class="m-split__code m-reveal" style="--d:120ms">
+        <div class="m-terminal m-terminal--tall" data-envelope-code>
+          <div class="m-terminal__bar"><span class="m-console__dots"><i></i><i></i><i></i></span><span>meta.json</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+          <pre dir="ltr"><code>{
+  <span class="tok-key">"meta"</span><span class="tok-punc">:</span> {
+    <span class="m-jsonline" data-field-line="observedAt"><span class="tok-key">"observedAt"</span><span class="tok-punc">:</span> <span class="tok-str">"2026-12-04T19:42:06.118Z"</span>,</span>
+    <span class="m-jsonline" data-field-line="generatedAt"><span class="tok-key">"generatedAt"</span><span class="tok-punc">:</span> <span class="tok-str">"2026-12-04T19:42:06.402Z"</span>,</span>
+    <span class="m-jsonline" data-field-line="dataAgeMs"><span class="tok-key">"dataAgeMs"</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,</span>
+    <span class="m-jsonline" data-field-line="freshness"><span class="tok-key">"freshness"</span><span class="tok-punc">:</span> <span class="tok-str">"FRESH"</span></span>
+  },
+  <span class="tok-key">"data"</span><span class="tok-punc">:</span> {
+    <span class="tok-key">"edition"</span><span class="tok-punc">:</span> <span class="tok-str">"PAPER"</span>,
+    <span class="tok-key">"serverName"</span><span class="tok-punc">:</span> <span class="tok-str">"survival"</span>,
+    <span class="tok-key">"onlinePlayers"</span><span class="tok-punc">:</span> <span class="tok-num">12</span>,
+    <span class="tok-key">"maxPlayers"</span><span class="tok-punc">:</span> <span class="tok-num">100</span>
+  }
+}</code></pre>
+          <div class="m-terminal__foot"><span class="m-terminal__cursor" aria-hidden="true"></span><span>2 s snapshot · 5 s freshness window</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="m-dark" id="read-only" data-spotlight>
+    <div class="m-dark__art" aria-hidden="true"><img src="../assets/kit/server-tower.svg" width="2130" height="3700" alt="" loading="lazy" decoding="async"></div>
+    <div class="m-dark__topo" aria-hidden="true">
+      <svg viewBox="0 0 900 520" fill="none">
+        <g class="m-topo__lines" stroke="currentColor" stroke-width="1">
+          <path d="M110 260 H290"/>
+          <path d="M290 260 H470"/>
+          <path d="M470 260 H650"/>
+          <path d="M470 260 C470 190 540 150 620 150"/>
+          <path d="M470 260 C470 330 540 370 620 370"/>
+          <path d="M650 260 C720 260 760 210 810 180"/>
+          <path d="M650 260 C720 260 760 310 810 340"/>
+        </g>
+        <g class="m-topo__nodes">
+          <circle cx="110" cy="260" r="26"/><circle cx="290" cy="260" r="32"/><circle cx="470" cy="260" r="38"/><circle cx="650" cy="260" r="26"/>
+          <circle cx="620" cy="150" r="20"/><circle cx="620" cy="370" r="20"/><circle cx="810" cy="180" r="16"/><circle cx="810" cy="340" r="16"/>
+        </g>
+        <g class="m-topo__labels" fill="currentColor" font-family="Inter, sans-serif" font-size="11">
+          <text x="110" y="264" text-anchor="middle">HTTP</text>
+          <text x="290" y="264" text-anchor="middle">SNAPSHOT</text>
+          <text x="470" y="264" text-anchor="middle">SNAPSHOT</text>
+          <text x="650" y="264" text-anchor="middle">READ</text>
+          <text x="620" y="154" text-anchor="middle">PAPER</text>
+          <text x="620" y="374" text-anchor="middle">VELOCITY</text>
+          <text x="810" y="184" text-anchor="middle">PLAYERS</text>
+          <text x="810" y="344" text-anchor="middle">BACKENDS</text>
+        </g>
+      </svg>
+    </div>
+    <div class="wrap m-dark__inner">
+      <header class="m-dark__head m-reveal">
+        <p class="m-kicker m-kicker--light">نموذج الأمان</p>
+        <h2 class="m-dark__title"><span>القراءة فقط</span><span class="m-dark__title-soft">هي الميزة.</span></h2>
+        <p class="m-dark__lead">لا توجد واجهة إدارة عن بُعد لتعطيلها، لأنها لم تُبنَ. تعرض الواجهة الحضور، لا التحكم.</p>
+      </header>
+      <div class="m-dark__grid">
+        <article class="m-dark__card m-reveal" style="--d:0ms">
+          <span class="m-dark__no">01</span>
+          <span class="m-dark__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+          <h3>لا مسارات كتابة</h3>
+          <p>كل المسارات GET. لا توجد واجهة أوامر أو دردشة أو جرد أو عالم أو صلاحيات لتأمينها، ولا يُقبل جسم طلب.</p>
+        </article><article class="m-dark__card m-reveal" style="--d:90ms">
+          <span class="m-dark__no">02</span>
+          <span class="m-dark__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
+          <h3>هوية محدودة</h3>
+          <p>يكشف اللاعبون UUID واسم المستخدم فقط. عناوين السيرفرات الخلفية وعناوين IP للاعبين لا تغادر السيرفر. ويضيف Velocity اسم السيرفر الحالي.</p>
+        </article><article class="m-dark__card m-reveal" style="--d:180ms">
+          <span class="m-dark__no">03</span>
+          <span class="m-dark__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-5"/><circle cx="12" cy="18" r="1"/></svg></span>
+          <h3>حدود افتراضية</h3>
+          <p>الصفحات حتى 100 عنصر، والمعدل 30 طلبًا في الثانية مع دفعة 60، والاتصالات 128. أهداف الطلبات والترويسات محدودة أيضًا.</p>
+        </article>
+      </div>
+      <div class="m-zero m-reveal">
+        <span class="m-zero__num" data-count="0">0</span>
+        <div><strong>مسار كتابة</strong><p>لا أوامر ولا دردشة ولا جرد ولا عالم ولا صلاحيات.</p></div>
+        <span class="m-zero__line" aria-hidden="true"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="m-section" id="start">
+    <div class="wrap">
+      <header class="m-section__head m-reveal">
+        <p class="m-kicker">بداية سريعة</p>
+        <h2 class="m-title">ابدأ في ثلاث خطوات.</h2>
+        <p class="m-lead">ثبّت الحزمة المناسبة لمنصتك، واقرأ المفتاح المولّد، وأرسل طلبًا واحدًا مصادقًا. يبقى المستمع على loopback حتى تضع وكيل TLS أمامه.</p>
+      </header>
+      <div class="m-start">
+        <ol class="m-steps m-reveal">
+          <li class="m-step">
+            <span class="m-step__no">01</span>
+            <span class="m-step__body"><strong>ثبّت النسخة</strong><span>ضع حزمة Paper أو Velocity في plugins/ وشغّل السيرفر مرة واحدة.</span></span>
+            <span class="m-step__mark" aria-hidden="true">→</span>
+          </li><li class="m-step">
+            <span class="m-step__no">02</span>
+            <span class="m-step__body"><strong>اقرأ المفتاح</strong><span>يولّد البرنامج مفتاحًا بطول 256 بت في plugins/Netra/api-key.txt أو plugins/netra/api-key.txt.</span></span>
+            <span class="m-step__mark" aria-hidden="true">⌁</span>
+          </li><li class="m-step">
+            <span class="m-step__no">03</span>
+            <span class="m-step__body"><strong>أرسل طلبًا</strong><span>مرّر المفتاح كرمز Bearer. ابدأ بـ /api/v1/status ثم تنقّل في /api/v1/players.</span></span>
+            <span class="m-step__mark" aria-hidden="true">✓</span>
+          </li>
+        </ol>
+        <div class="m-start__code m-reveal" style="--d:120ms">
+          <div class="codeblock " data-copy-scope>
+  <div class="codeblock__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="codeblock__label">أول طلب</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+  <pre dir="ltr"><code><span class="tok-key">export</span> NETRA_URL=<span class="tok-str">&quot;http://127.0.0.1:8765&quot;</span>
+<span class="tok-key">export</span> NETRA_KEY=<span class="tok-str">&quot;$(cat plugins/Netra/api-key.txt)&quot;</span>
+
+<span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;$NETRA_URL/api/v1/status&quot;</span> | <span class="tok-key">jq</span></code></pre>
+</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="m-system" aria-labelledby="system-title">
+    <div class="wrap m-system__inner">
+      <header class="m-system__head m-reveal">
+        <p class="m-kicker">نظام التصميم</p>
+        <h2 class="m-title" id="system-title">نظام دافئ لـ JSON بارد.</h2>
+        <p class="m-lead">تحمل لوحة Mistral والخط التحريري والهندسة الرصينة التوثيق. أسطح كريمية بجانب طرفية داكنة؛ والبرتقالي محجوز للفعل والانتباه.</p>
+      </header>
+      <div class="m-system__grid m-reveal" style="--d:100ms">
+        <div class="m-swatch m-swatch--orange" style="--c:#fa520f"><span>fa520f</span></div>
+        <div class="m-swatch" style="--c:#ffa110"><span>ffa110</span></div>
+        <div class="m-swatch" style="--c:#ffd900"><span>ffd900</span></div>
+        <div class="m-swatch" style="--c:#fff8e0"><span>fff8e0</span></div>
+        <div class="m-swatch" style="--c:#1f1f1f"><span>1f1f1f</span></div>
+        <div class="m-swatch m-swatch--type"><span>PP Editorial Old</span><small>84px · 1.05 · −1.5px</small></div>
+        <div class="m-swatch m-swatch--radius"><span>أزرار 8px · بطاقات 12px</span><i></i><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="m-cta">
+    <div class="wrap">
+      <div class="m-cta__card m-reveal">
+        <span class="m-cta__sun" aria-hidden="true"></span>
+        <div class="m-cta__art" aria-hidden="true"><img src="../assets/kit/mountain.svg" width="3252" height="2832" alt="" loading="lazy" decoding="async"></div>
+        <div class="m-cta__copy">
+          <p class="m-kicker">العقد</p>
+          <h2 class="m-cta__title">اقرأ العقد قبل أن تبني.</h2>
+          <p>يغطي الدليل التثبيت والمفاتيح والمستمع وحدود الإصدار. ويغطي المرجع كل مسار ومعامل وحقل وفشل.</p>
+        </div>
+        <div class="m-cta__actions">
+          <a class="btn btn--primary" href="guide/">اقرأ الدليل <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+          <a class="btn btn--cream" href="api/">افتح مرجع API</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+  <div class="sunset" aria-hidden="true"></div>
+  <footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="./">
+          <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2.5 16C7.2 9.2 11.7 6 16 6s8.8 3.2 13.5 10C24.8 22.8 20.3 26 16 26S7.2 22.8 2.5 16Z" stroke="currentColor" stroke-width="2.1"/><circle cx="16" cy="16" r="4.2" fill="#fa520f"/><circle cx="16" cy="16" r="1.4" fill="#fff8e0"/></svg>
+          <span class="brand__word">NETRA<b>_</b></span>
+        </a>
+        <p class="footer__blurb">واجهة REST للقراءة فقط لسيرفرات Paper ووكلاء Velocity. بُنيت كإضافة Netra، وموثّقة بالعربية والإنجليزية.</p>
+      </div>
+      <div class="footer__col">
+        <h3>التوثيق</h3>
+        <ul>
+          <li><a href="guide/">الدليل</a></li>
+          <li><a href="api/">مرجع API</a></li>
+          <li><a href="guide/#compatibility">التوافق</a></li>
+          <li><a href="guide/#release">حالة الإصدار</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>المشروع</h3>
+        <ul>
+          <li><a href="https://github.com/motaz-darawsha/netra-api" rel="noopener">مستودع المصدر</a></li>
+          <li><a href="https://github.com/motaz-darawsha/netra-api/issues" rel="noopener">المشكلات</a></li>
+          <li><a href="https://github.com/motaz-darawsha/netra-api/security/advisories" rel="noopener">تنبيهات الأمان</a></li>
+          <li><a href="https://github.com/motaz-darawsha/netra-api-docs" rel="noopener">مصدر التوثيق</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>قانوني</h3>
+        <ul>
+          <li><a href="https://github.com/motaz-darawsha/netra-api/blob/main/LICENSE" rel="noopener">Apache-2.0</a></li>
+          <li><a href="guide/#security">نموذج الأمان</a></li>
+          <li><a href="https://github.com/motaz-darawsha/netra-api-docs/blob/main/DESIGN.md" rel="noopener">نظام التصميم</a></li>
+          <li><a href="api/#errors">مرجع الأخطاء</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Netra · التوثيق والكود.</span>
+      <span>الصور عبر Unsplash · الرسوم عبر <a href="https://kitbitz.art" rel="noopener">Kitbitz</a> (CC0)</span>
+      <span>Netra غير تابعة لـ PaperMC أو Velocity أو Mojang.</span>
+      <span class="footer__license"><i aria-hidden="true"></i> Apache-2.0</span>
+    </div>
+  </div>
+</footer>
+  <dialog class="search-dialog" data-search-dialog aria-label="ابحث في التوثيق">
+  <div class="search-dialog__box">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+    <input class="search-dialog__input" type="search" autocomplete="off" spellcheck="false" placeholder="ابحث عن مسار أو حقل أو موضوع…" aria-label="ابحث في التوثيق" data-search-input>
+    <button class="search-dialog__close" type="button" data-search-close>Esc</button>
+  </div>
+  <div class="search-dialog__results" data-search-results>
+    <p class="search-dialog__hint">اكتب مسارًا أو حقلًا أو موضوعًا.</p>
+  </div>
+  <div class="search-dialog__foot"><span><kbd>↑</kbd> <kbd>↓</kbd> للتنقل</span><span><kbd>↵</kbd> للفتح</span><span><kbd>esc</kbd> للإغلاق</span></div>
+</dialog>
+  <script type="application/json" id="search-data">[{"p":"نظرة عامة","t":"شبكتك، بصيغة JSON.","d":"حالة السيرفر واللاعبين المتصلين والسيرفرات الخلفية من سيرفرات ماينكرافت. مفتاح واحد، ردود محدودة، وحقل حداثة في كل استجابة.","h":"index.html#top","k":"overview api rest paper velocity json"},{"p":"نظرة عامة","t":"نسختان، عقد واحد.","d":"تجيب Paper عن سيرفر واحد. ويجيب Velocity عن الوكيل وكل سيرفر خلفي يعرفه. غلاف الاستجابة متطابق، لذا يمكن للعميل تبديل النسخة دون تغيير المحلّل.","h":"index.html#editions","k":"paper velocity editions port 8765 8766"},{"p":"نظرة عامة","t":"شاهد شكل الاستجابة.","d":"كل استجابة ناجحة تحمل غلاف meta نفسه وكائن data خاصًا بالمسار. بدّل المسار لترى الطلب والحمولة الدقيقة.","h":"index.html#preview","k":"request response status players health json"},{"p":"نظرة عامة","t":"ما الذي تعد به كل استجابة.","d":"الحداثة جزء من العقد، لا فكرة لاحقة. كل حمولة تخبرك متى رُصدت المنصة، ومتى بُنيت الاستجابة، وعمر البيانات.","h":"index.html#envelope","k":"meta observedAt generatedAt dataAgeMs freshness stale"},{"p":"نظرة عامة","t":"القراءة فقط هي الميزة.","d":"لا توجد واجهة إدارة عن بُعد لتعطيلها، لأنها لم تُبنَ. تعرض الواجهة الحضور، لا التحكم.","h":"index.html#read-only","k":"security read-only bearer ip write"},{"p":"نظرة عامة","t":"ابدأ في ثلاث خطوات.","d":"ثبّت الحزمة المناسبة لمنصتك، واقرأ المفتاح المولّد، وأرسل طلبًا واحدًا مصادقًا. يبقى المستمع على loopback حتى تضع وكيل TLS أمامه.","h":"index.html#start","k":"install quick start curl key bearer"},{"p":"الدليل","t":"ثبّت Netra، ثم اقرأ مفتاحًا واحدًا.","d":"حزمتان، منفذان، ونموذج مصادقة واحد. الواجهة للقراءة فقط من أول طلب، ويبقى المستمع على loopback حتى تضع وكيل TLS أمامه.","h":"guide/#","k":"install guide authentication key listener"},{"p":"الدليل","t":"ما تحتاجه","d":"تصدر Netra كحزم منفصلة لـ Paper وVelocity. ثبّت الحزمة المطابقة للمنصة التي تشغّلها فقط. الخلط بينها غير مدعوم، ولا يُدّعى توافق Folia أو Purpur.","h":"guide/#requirements","k":"ما تحتاجه"},{"p":"الدليل","t":"ثبّت الحزمة","d":"ضع الحزمة في مجلد plugins/ الخاص بالمنصة وشغّل السيرفر أو الوكيل مرة واحدة. ينشئ البرنامج مجلد بياناته، ويكتب إعدادًا افتراضيًا، ويبدأ المستمع، ويولّد مفتاح API عند أول بدء ناجح.","h":"guide/#install","k":"التثبيت"},{"p":"الدليل","t":"صادق بمفتاح Bearer واحد","d":"كل طلب إلى /api/v1/** يحتاج الترويسة Authorization: Bearer &lt;API_KEY&gt;. المفتاح رمز عشوائي معتم بطول 256 بت يُولَّد محليًا. ليس حساب ماينكرافت، ولا سر توجيه Velocity، ولا JWT.","h":"guide/#authentication","k":"المصادقة"},{"p":"الدليل","t":"أرسل أول طلب","d":"اقرأ المفتاح في متغير بيئة كي لا يظهر حرفيًا في سجل الأوامر. فحوص الصحة بلا مصادقة، لذا ابدأ بها إذا أردت فقط التأكد من أن المستمع حي.","h":"guide/#first-request","k":"أول طلب"},{"p":"الدليل","t":"شغّل المستمع","d":"عنوان الربط الافتراضي هو 127.0.0.1. هذا مقصود: صُممت الواجهة لتقف خلف وكيل عكسي محلي أو شبكة خاصة أو جدار ناري، لا على الإنترنت العام مباشرة.","h":"guide/#listener","k":"المستمع"},{"p":"الدليل","t":"افهم غلاف الاستجابة","d":"الاستجابات الناجحة في /api/v1/** تحمل مفتاحين علويين: meta وdata. فحوص الصحة استثناء: تعيد حقل status واحدًا بلا غلاف.","h":"guide/#responses","k":"نموذج الاستجابة"},{"p":"الدليل","t":"الأخطاء والحدود","d":"تستخدم الأخطاء شكلًا واحدًا: { \"error\": { \"code\", \"message\", \"requestId\" } }. الرسالة عامة عمدًا. معرّف الطلب معتم ومفيد لمطابقة فشل العميل مع سجلات السيرفر.","h":"guide/#errors","k":"الأخطاء والحدود"},{"p":"الدليل","t":"التوافق والأدلة","d":"هذه المصفوفة تسجل ما بُني وشُغّل فعليًا في 2026-12-02. ليست وعدًا بأن كل إصدار تصحيحي في السلسلة يعمل. لا يُدّعى توافق Folia أو Purpur.","h":"guide/#compatibility","k":"التوافق"},{"p":"الدليل","t":"حالة الإصدار: غير جاهز","d":"تبقى بوابة الإصدار NOT READY. نجح البناء النظيف وCI المستضاف، لكن ذلك لا يغلق فجوات التكامل والأمان. لا تصف Netra بأنها جاهزة للإنتاج، ولا تعرّضها لشبكات غير موثوقة.","h":"guide/#release","k":"حالة الإصدار"},{"p":"الدليل","t":"نموذج الأمان","d":"Netra واجهة حضور للقراءة فقط. تكشف هوية متصلة وأسماء سيرفرات خلفية، لا تحكمًا. لا يوجد مسار كتابة ولا إدارة عن بُعد ولا دردشة أو جرد أو عالم أو صلاحيات.","h":"guide/#security","k":"الأمان"},{"p":"مرجع API","t":"كل مسار، وكل حقل.","d":"اختر نسخة، ثم اقرأ الطلب والاستجابة الدقيقة. المسارات المعلّمة Both موجودة في Paper وVelocity. مسارات Velocity تعيد 404 على Paper، والعكس صحيح لمسارات Paper.","h":"api/#","k":"api reference routes fields"},{"p":"مرجع API","t":"GET /api/v1/status","d":"حالة السيرفر أو الشبكة في لقطة واحدة.","h":"api/#status","k":"/api/v1/status core paper velocity"},{"p":"مرجع API","t":"GET /api/v1/players","d":"اعرض اللاعبين المتصلين مع ترقيم صفحات محدود.","h":"api/#players","k":"/api/v1/players core paper velocity"},{"p":"مرجع API","t":"GET /api/v1/players/{uuid}","d":"احصل على لاعب متصل واحد عبر UUID.","h":"api/#player","k":"/api/v1/players/{uuid} core paper velocity"},{"p":"مرجع API","t":"GET /api/v1/server","d":"بيانات سيرفر Paper الوصفية.","h":"api/#server","k":"/api/v1/server paper paper"},{"p":"مرجع API","t":"GET /api/v1/servers","d":"اعرض السيرفرات الخلفية المسجلة في Velocity.","h":"api/#servers","k":"/api/v1/servers velocity velocity"},{"p":"مرجع API","t":"GET /api/v1/servers/{serverName}","d":"احصل على سيرفر خلفي مسجل واحد.","h":"api/#server-detail","k":"/api/v1/servers/{serverName} velocity velocity"},{"p":"مرجع API","t":"GET /api/v1/servers/{serverName}/players","d":"اعرض اللاعبين المتصلين عبر الوكيل على سيرفر خلفي واحد.","h":"api/#server-players","k":"/api/v1/servers/{serverName}/players velocity velocity"},{"p":"مرجع API","t":"GET /api/v1/servers/{serverName}/health","d":"احصل على حالة ping المخزنة للسيرفر الخلفي.","h":"api/#server-health","k":"/api/v1/servers/{serverName}/health velocity velocity"},{"p":"مرجع API","t":"GET /health/live","d":"فحص الحياة. بلا مصادقة.","h":"api/#health-live","k":"/health/live health paper velocity"},{"p":"مرجع API","t":"GET /health/ready","d":"فحص جهوزية اللقطة. بلا مصادقة.","h":"api/#health-ready","k":"/health/ready health paper velocity"},{"p":"مرجع API","t":"مرجع الأخطاء","d":"شكل خطأ واحد لكل فشل. معرّف الطلب معتم؛ استخدمه لمطابقة فشل العميل مع سجلات السيرفر.","h":"api/#errors","k":"errors status 401 404 429 500 503"},{"p":"مرجع API","t":"الحدود باختصار","d":"حجم الصفحة: 1–100 عنصر · الإزاحة: 0–100000 · المعدل: 30 طلب/ث · دفعة 60 · الاتصالات: 128 · هدف الطلب: 2048 حرفًا · سلسلة الاستعلام: 1024 حرفًا · الترويسات: 64 · مهلة الطلب: 10 ث","h":"api/#limits","k":"limits rate pagination"},{"p":"مرجع API","t":"الغلاف","d":"كل نجاح مصادق يعيد meta وdata. data خاصة بالمسار؛ وmeta هي الحقول الخمسة نفسها دائمًا.","h":"api/#envelope","k":"meta envelope freshness"}]</script>
+  <script>window.__NETRA_LANG__="ar";window.__NETRA_OTHER__="../";window.__NETRA_BASE__="../assets/";</script>
+</body>
+</html>

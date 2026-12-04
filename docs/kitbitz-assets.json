@@ -1,0 +1,75 @@
+{
+  "server": "https://mcp.kitbitz.art",
+  "license": {
+    "id": "CC0-1.0",
+    "name": "CC0 1.0 Universal",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source": {
+    "assetRepository": "https://github.com/CaptExcellent/kits-library-assets",
+    "assetRevision": "c67532ddf21cef61827de203344282cc9c2cecae"
+  },
+  "assets": [
+    {
+      "assetId": "cyberpunk-kit:Building 1",
+      "name": "Industrial Server Tower",
+      "kit": "cyberpunk-kit",
+      "detailUrl": "https://kitbitz.art/illustrations/cyberpunk-kit/industrial-server-tower-3321b8e8",
+      "svg": "https://assets.kitbitz.art/kits/cyberpunk-kit/Building%201.svg",
+      "local": "assets/kit/server-tower.svg",
+      "use": "dark security section, decorative backdrop"
+    },
+    {
+      "assetId": "nature-kit:Mountain 1",
+      "name": "Mountain",
+      "kit": "nature-kit",
+      "detailUrl": "https://kitbitz.art/illustrations/nature-kit/mountain-d05aa943",
+      "svg": "https://assets.kitbitz.art/kits/nature-kit/Mountain%201.svg",
+      "local": "assets/kit/mountain.svg",
+      "use": "cream CTA band, decorative backdrop"
+    }
+  ],
+  "pack": {
+    "preferredFormat": "svg",
+    "allowFallback": true,
+    "totalRequested": 2,
+    "totalReady": 2,
+    "source": {
+      "assetRepository": "https://github.com/CaptExcellent/kits-library-assets",
+      "assetRevision": "c67532ddf21cef61827de203344282cc9c2cecae"
+    },
+    "license": {
+      "id": "CC0-1.0",
+      "name": "CC0 1.0 Universal",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "files": [
+      {
+        "assetId": "cyberpunk-kit:Building 1",
+        "name": "Industrial Server Tower",
+        "kit": "cyberpunk-kit",
+        "format": "svg",
+        "usedFallback": false,
+        "filename": "industrial-server-tower--3321b8e8.svg",
+        "sourceUrl": "https://assets.kitbitz.art/kits/cyberpunk-kit/Building%201.svg",
+        "resource": "kits://asset/cyberpunk-kit%3ABuilding%201/svg",
+        "metadataResource": "kits://asset/cyberpunk-kit%3ABuilding%201/metadata"
+      },
+      {
+        "assetId": "nature-kit:Mountain 1",
+        "name": "Mountain",
+        "kit": "nature-kit",
+        "format": "svg",
+        "usedFallback": false,
+        "filename": "mountain--d05aa943.svg",
+        "sourceUrl": "https://assets.kitbitz.art/kits/nature-kit/Mountain%201.svg",
+        "resource": "kits://asset/nature-kit%3AMountain%201/svg",
+        "metadataResource": "kits://asset/nature-kit%3AMountain%201/metadata"
+      }
+    ],
+    "unavailable": [],
+    "importSuggestions": [
+      "Import SVG resources as editable vectors and retain their catalog asset IDs in layer metadata."
+    ]
+  }
+}

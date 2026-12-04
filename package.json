@@ -1,0 +1,12 @@
+{
+  "name": "netra-api-docs",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dark, bilingual documentation for the Netra read-only REST API for Paper and Velocity.",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "python3 -m http.server 8899"
+  },
+  "license": "Apache-2.0"
+}

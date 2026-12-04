@@ -1,0 +1,1662 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark" class="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>مرجع API — Netra v1</title>
+  <meta name="description" content="كل مسارات Netra v1 لـ Paper وVelocity: أمثلة الطلبات، وحمولات الاستجابة، والمعاملات، والحقول، ورموز الحالة، والحدود.">
+  <meta name="theme-color" content="#141110">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://motaz-darawsha.github.io/netra-api-docs/ar/api/index.html">
+  <link rel="alternate" hreflang="en" href="https://motaz-darawsha.github.io/netra-api-docs/api/index.html">
+  <link rel="alternate" hreflang="ar" href="https://motaz-darawsha.github.io/netra-api-docs/ar/api/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://motaz-darawsha.github.io/netra-api-docs/api/index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="مرجع API — Netra v1">
+  <meta property="og:description" content="كل مسارات Netra v1 لـ Paper وVelocity: أمثلة الطلبات، وحمولات الاستجابة، والمعاملات، والحقول، ورموز الحالة، والحدود.">
+  <meta property="og:url" content="https://motaz-darawsha.github.io/netra-api-docs/ar/api/index.html">
+  <meta property="og:site_name" content="Netra API documentation">
+  <meta property="og:image" content="https://motaz-darawsha.github.io/netra-api-docs/assets/brand/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="مرجع API — Netra v1">
+  <meta name="twitter:description" content="كل مسارات Netra v1 لـ Paper وVelocity: أمثلة الطلبات، وحمولات الاستجابة، والمعاملات، والحقول، ورموز الحالة، والحدود.">
+  <meta name="twitter:image" content="https://motaz-darawsha.github.io/netra-api-docs/assets/brand/og.png">
+  <link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../../assets/fonts/noto-naskh-arabic-400-normal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/ibm-plex-sans-arabic-400-normal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('is-ready')},1100)</script>
+  <script defer src="../../assets/site.js"></script>
+</head>
+<body data-lang="ar" data-page="api">
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <div class="promo"><div class="wrap promo__inner"><span class="promo__dot" aria-hidden="true"></span><span>Netra 1.0.0 معاينة محدودة، وليست إصدارًا للإنتاج.</span><a href="../guide/#release">اقرأ حالة الإصدار <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></div></div>
+  <header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="../" aria-label="Netra API">
+      <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2.5 16C7.2 9.2 11.7 6 16 6s8.8 3.2 13.5 10C24.8 22.8 20.3 26 16 26S7.2 22.8 2.5 16Z" stroke="currentColor" stroke-width="2.1"/><circle cx="16" cy="16" r="4.2" fill="#fa520f"/><circle cx="16" cy="16" r="1.4" fill="#fff8e0"/></svg>
+      <span class="brand__word">NETRA<b>_</b></span>
+    </a>
+    <nav aria-label="التنقل الرئيسي">
+      <ul class="nav__menu">
+        <li><a class="nav__link" href="../guide/">الدليل</a></li>
+        <li><a class="nav__link" href="../api/" aria-current="page">API</a></li>
+        <li><a class="nav__link" href="../guide/#security">الأمان</a></li>
+        <li><a class="nav__link" href="https://github.com/motaz-darawsha/netra-api" rel="noopener">GitHub</a></li>
+      </ul>
+    </nav>
+    <div class="nav__actions">
+      <button class="nav__search" type="button" data-search-open aria-label="ابحث في التوثيق">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg><span>بحث</span><span class="kbd">⌘K</span>
+      </button>
+      <a class="nav__lang" href="../../api/" hreflang="en" lang="en" title="Read in English">English</a>
+      <button class="nav__toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-sheet" aria-label="القائمة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="nav__sheet" id="nav-sheet" data-menu-sheet>
+    <ul>
+      <li><a href="../guide/">الدليل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+      <li><a href="../api/">API <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+      <li><a href="../guide/#security">الأمان <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></li>
+      <li><a href="https://github.com/motaz-darawsha/netra-api" rel="noopener">GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a></li>
+    </ul>
+    <div class="nav__sheet-foot">
+      <button class="btn btn--secondary" type="button" data-search-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg> بحث</button>
+      <a class="btn btn--secondary" href="../../api/" hreflang="en" lang="en">English</a>
+    </div>
+  </div>
+</header>
+  <div class="scroll-progress" aria-hidden="true"><i data-progress></i></div>
+  <main id="main">
+  <section class="docs-hero"><div class="wrap docs-hero__inner">
+  <div>
+    <p class="eyebrow">مرجع API · v1</p>
+    <h1>كل مسار، وكل حقل.</h1>
+    <p class="docs-hero__lead">اختر نسخة، ثم اقرأ الطلب والاستجابة الدقيقة. المسارات المعلّمة Both موجودة في Paper وVelocity. مسارات Velocity تعيد 404 على Paper، والعكس صحيح لمسارات Paper.</p>
+    <p class="docs-hero__meta"><span>v1.0.0</span><span>حُدّث 2026-12-04</span><span>Apache-2.0</span></p>
+  </div>
+  <aside class="docs-hero__side" aria-label="باختصار">
+    <p><span>النسخ</span><b dir="ltr">Paper / Velocity</b></p><p><span>المصادقة</span><b dir="ltr">Bearer</b></p><p><span>الطرق</span><b dir="ltr">GET</b></p><p><span>المنافذ</span><b dir="ltr">8765 / 8766</b></p>
+  </aside>
+</div></section>
+  <div class="wrap docs">
+    <aside class="sidebar" aria-label="في هذه الصفحة">
+  <div class="sidebar__group">
+    <p class="sidebar__title">المسارات</p>
+    <ul><li><a href="#routes">كل المسارات</a></li><li><a href="#group-core">المسارات الأساسية</a></li><li><a href="#group-paper">Paper فقط</a></li><li><a href="#group-velocity">Velocity فقط</a></li><li><a href="#group-health">فحوص الصحة</a></li></ul>
+  </div><div class="sidebar__group">
+    <p class="sidebar__title">العقد</p>
+    <ul><li><a href="#envelope">الغلاف</a></li><li><a href="#errors">مرجع الأخطاء</a></li><li><a href="#limits">الحدود باختصار</a></li><li><a href="../../guide/#authentication">المصادقة</a></li></ul>
+  </div>
+  <div class="sidebar__note"><b>جرّبها محليًا</b>الواجهة على loopback افتراضيًا. شغّل سيرفرًا محليًا ثم استبدل عنوان الأساس أعلاه.</div>
+</aside>
+    <div class="docs__main">
+      <details class="toc-mobile">
+  <summary>في هذه الصفحة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+  <ul><li><a href="#routes">كل المسارات</a></li><li><a href="#group-core">المسارات الأساسية</a></li><li><a href="#group-paper">Paper فقط</a></li><li><a href="#group-velocity">Velocity فقط</a></li><li><a href="#group-health">فحوص الصحة</a></li><li><a href="#envelope">الغلاف</a></li><li><a href="#errors">مرجع الأخطاء</a></li><li><a href="#limits">الحدود باختصار</a></li><li><a href="../../guide/#authentication">المصادقة</a></li></ul>
+</details>
+      <div class="prose" style="max-width:none">
+        <h2 id="routes">كيف تقرأ هذه الصفحة</h2>
+        <p>مرشّح المنصة يحصر الصفحة في نسخة واحدة. كل مثال يستخدم متغيرات بيئة للمفتاح، فلا يحتوي المقطع على اعتماد. عنوان الأساس قابل للتعديل ويحدّث كل طلب أسفله.</p>
+      </div>
+
+      <div class="platform" data-api-control>
+        <div class="platform__head">
+          <p class="platform__label">النسخة</p>
+          <div class="pill-tabs" role="tablist" aria-label="النسخة">
+            <button class="pill-tab" type="button" role="tab" aria-selected="true" data-api-platform="paper">Paper <span class="pill-tab__count">4</span></button>
+            <button class="pill-tab" type="button" role="tab" aria-selected="false" data-api-platform="velocity">Velocity <span class="pill-tab__count">7</span></button>
+          </div>
+          <span style="font-size:12px;color:var(--steel)" data-api-count>عرض نقاط Paper</span>
+        </div>
+        <div class="base-bar">
+          <label for="base-url">عنوان الأساس</label>
+          <input id="base-url" type="text" inputmode="url" spellcheck="false" value="http://127.0.0.1:8765" data-base-url>
+          <span style="font-size:11px;color:var(--steel)">يُستخدم في كل أمثلة الطلبات في هذه الصفحة.</span>
+        </div>
+      </div>
+
+      <section class="m-playground" data-playground aria-labelledby="playground-title">
+        <div class="m-playground__head">
+          <div>
+            <p class="m-kicker">طلب محاكى</p>
+            <h2 class="m-playground__title" id="playground-title">أرسل طلبًا بلا سيرفر.</h2>
+          </div>
+          <span class="m-playground__badge"><span class="dot-live"></span>معاينة محلية</span>
+        </div>
+        <div class="m-playground__bar">
+          <span class="method method--get">GET</span>
+          <label class="sr-only" for="play-route">المسار</label>
+          <select id="play-route" data-play-route></select>
+          <button class="btn btn--primary" type="button" data-play-send>أرسل الطلب</button>
+          <span class="m-playground__base" data-play-base dir="ltr">http://127.0.0.1:8765</span>
+        </div>
+        <div class="m-playground__grid">
+          <div class="m-terminal" data-copy-scope>
+            <div class="m-terminal__bar"><span class="m-console__dots"><i></i><i></i><i></i></span><span>الطلب</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+            <pre dir="ltr"><code data-play-curl></code></pre>
+          </div>
+          <div class="m-terminal m-terminal--response" data-copy-scope>
+            <div class="m-terminal__bar"><span class="m-console__dots"><i></i><i></i><i></i></span><span>الاستجابة</span><span class="m-playground__status" data-play-status>Idle</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+            <pre dir="ltr"><code data-play-response>اضغط أرسل الطلب لمعاينة الحمولة.</code></pre>
+          </div>
+        </div>
+        <p class="m-playground__note">محاكاة محلية. تعمل Netra على سيرفرك؛ هذه الصفحة لا تستدعي واجهة حية.</p>
+      </section>
+
+      <script type="application/json" id="playground-data">[{"id":"status","path":"/api/v1/status","platforms":["paper","velocity"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"edition":"PAPER","serverName":"survival","onlinePlayers":12,"maxPlayers":100}}},{"id":"players","path":"/api/v1/players?limit=2&offset=0","platforms":["paper","velocity"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"items":[{"uuid":"8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01","username":"Mira_"},{"uuid":"c9f0f895-fb98-4c1e-9a3a-6b7d2e8c4f12","username":"Karim_22"}],"pagination":{"limit":2,"offset":0,"total":12}}}},{"id":"player","path":"/api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01","platforms":["paper","velocity"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"uuid":"8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01","username":"Mira_"}}},{"id":"server","path":"/api/v1/server","platforms":["paper"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"name":"survival","implementation":"Paper","version":"1.21.11","javaVersion":"21.0.13.1"}}},{"id":"servers","path":"/api/v1/servers","platforms":["velocity"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"items":[{"name":"lobby","health":"ONLINE","pingMs":18,"checkedAt":"2026-12-04T19:42:02.007Z"},{"name":"survival","health":"ONLINE","pingMs":24,"checkedAt":"2026-12-04T19:42:02.043Z"},{"name":"creative","health":"STALE","pingMs":61,"checkedAt":"2026-12-04T19:41:31.512Z"}],"total":3}}},{"id":"server-detail","path":"/api/v1/servers/lobby","platforms":["velocity"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"name":"lobby","health":"ONLINE","pingMs":18,"checkedAt":"2026-12-04T19:42:02.007Z"}}},{"id":"server-players","path":"/api/v1/servers/lobby/players?limit=2&offset=0","platforms":["velocity"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"items":[{"uuid":"8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01","username":"Mira_","serverName":"lobby"},{"uuid":"a3d1c7e2-5f4b-4b8a-9c6d-2e1f0a9b8c77","username":"Samer","serverName":"lobby"}],"pagination":{"limit":2,"offset":0,"total":14}}}},{"id":"server-health","path":"/api/v1/servers/lobby/health","platforms":["velocity"],"auth":true,"body":{"meta":{"apiVersion":"v1","observedAt":"2026-12-04T19:42:06.118Z","generatedAt":"2026-12-04T19:42:06.402Z","dataAgeMs":284,"freshness":"FRESH"},"data":{"name":"lobby","health":"ONLINE","pingMs":18,"checkedAt":"2026-12-04T19:42:02.007Z"}}},{"id":"health-live","path":"/health/live","platforms":["paper","velocity"],"auth":false,"body":{"status":"ok"}},{"id":"health-ready","path":"/health/ready","platforms":["paper","velocity"],"auth":false,"body":{"status":"ready"}}]</script>
+
+      <div id="api-groups">
+        <section class="api-group" id="group-core" data-group="core">
+            <h2>المسارات الأساسية</h2>
+            <p class="callout">متاحة في النسختين. تختلف الحمولة حيث يُذكر.</p>
+            <article class="endpoint" id="status" data-platforms="paper velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/status</h3>
+        <p class="endpoint__summary">حالة السيرفر أو الشبكة في لقطة واحدة.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--cream">النسختان</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">يعيد النسخة، والاسم كما يبلّغ عنه النظام، وعدد اللاعبين المتصلين، وإجماليات خاصة بكل نسخة. تضيف Paper حقل maxPlayers، ويضيف Velocity الحقلين registeredServers و onlineServers. الأرقام تصف اللقطة عند meta.observedAt، لا لحظة قراءة الاستجابة.</p>
+      
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>الطلب</span><code dir="ltr">GET /api/v1/status</code></p>
+    <div class="code-tabs" role="tablist" aria-label="الطلب">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-status-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-status-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-status-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-status-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/status</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/status&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-status-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/status</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/status&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-status-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/status</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/status&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>الاستجابة</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="الحالة">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-status">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="200" data-owner="status-status">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="401" data-owner="status-status">401</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="503" data-owner="status-status">503</button>
+          </div>
+          <div data-status-set="status-status">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;edition&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;PAPER&quot;</span>,
+    <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;survival&quot;</span>,
+    <span class="tok-key">&quot;onlinePlayers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">12</span>,
+    <span class="tok-key">&quot;maxPlayers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">100</span>
+  }
+}</code></pre>
+    <div class="response-panel__note">Paper. أما Velocity فيعيد registeredServers و onlineServers بدل maxPlayers.</div>
+  </div></div><div data-status-panel="200" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;edition&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;VELOCITY&quot;</span>,
+    <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;proxy&quot;</span>,
+    <span class="tok-key">&quot;onlinePlayers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">37</span>,
+    <span class="tok-key">&quot;registeredServers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">4</span>,
+    <span class="tok-key">&quot;onlineServers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">3</span>
+  }
+}</code></pre>
+    <div class="response-panel__note">نسخة Velocity من المسار نفسه.</div>
+  </div></div><div data-status-panel="401" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">401 Unauthorized</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="503" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--5xx">503 Service Unavailable</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;NOT_READY&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;API is not ready.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>حقول الاستجابة</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>النوع</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>data.edition</td><td><code>PAPER | VELOCITY</code></td><td>النسخة التي أنتجت اللقطة.</td></tr><tr><td>data.serverName</td><td><code>string</code></td><td>الاسم الذي يبلّغ عنه النظام.</td></tr><tr><td>data.onlinePlayers</td><td><code>integer</code></td><td>اللاعبون في اللقطة الحالية.</td></tr><tr><td>data.maxPlayers</td><td><code>integer?</code></td><td>في Paper فقط. يُحذف في Velocity.</td></tr><tr><td>data.registeredServers</td><td><code>integer</code></td><td>في Velocity فقط. عدد السيرفرات الخلفية المسجلة.</td></tr><tr><td>data.onlineServers</td><td><code>integer</code></td><td>في Velocity فقط. السيرفرات ذات الحالة ONLINE المخزنة.</td></tr></tbody>
+    </table></div>
+  </div>
+      <p class="endpoint__note">يعدّ onlineServers السيرفرات الخلفية التي كانت آخر عملية ping لها ONLINE. هذا ليس فحصًا لصحة التطبيق نفسه.</p>
+    </div>
+  </article><article class="endpoint" id="players" data-platforms="paper velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/players</h3>
+        <p class="endpoint__summary">اعرض اللاعبين المتصلين مع ترقيم صفحات محدود.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--cream">النسختان</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">يعيد صفحة من اللاعبين المتصلين حاليًا. كل عنصر يحمل UUID واسم المستخدم؛ ويضيف Velocity اسم السيرفر الخلفي الذي يربطه الوكيل باللاعب حاليًا. يُطبّق الترقيم بعد أي تصفية حسب السيرفر الخلفي، والترتيب غير مضمون.</p>
+      <div class="params">
+    <h3>المعاملات</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>الموقع</th><th>النوع</th><th>مطلوب</th><th>الافتراضي</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>limit</td><td>query</td><td>integer</td><td>لا</td><td><code>50</code></td><td>حجم الصفحة، 1–100.</td></tr><tr><td>offset</td><td>query</td><td>integer</td><td>لا</td><td><code>0</code></td><td>عدد العناصر المتجاوزة، 0–100000.</td></tr></tbody>
+    </table></div>
+  </div>
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>الطلب</span><code dir="ltr">GET /api/v1/players?limit=2&amp;offset=0</code></p>
+    <div class="code-tabs" role="tablist" aria-label="الطلب">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-players-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-players-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-players-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-players-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/players?limit=2&amp;offset=0</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/players?limit=2&amp;offset=0&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-players-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/players?limit=2&amp;offset=0</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/players?limit=2&amp;offset=0&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-players-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/players?limit=2&amp;offset=0</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/players?limit=2&amp;offset=0&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>الاستجابة</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="الحالة">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-players">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="200" data-owner="status-players">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="400" data-owner="status-players">400</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="401" data-owner="status-players">401</button>
+          </div>
+          <div data-status-set="status-players">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;items&quot;</span><span class="tok-punc">:</span> [
+      {
+        <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>,
+        <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Mira_&quot;</span>
+      },
+      {
+        <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;c9f0f895-fb98-4c1e-9a3a-6b7d2e8c4f12&quot;</span>,
+        <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Karim_22&quot;</span>
+      }
+    ],
+    <span class="tok-key">&quot;pagination&quot;</span><span class="tok-punc">:</span> {
+      <span class="tok-key">&quot;limit&quot;</span><span class="tok-punc">:</span> <span class="tok-num">2</span>,
+      <span class="tok-key">&quot;offset&quot;</span><span class="tok-punc">:</span> <span class="tok-num">0</span>,
+      <span class="tok-key">&quot;total&quot;</span><span class="tok-punc">:</span> <span class="tok-num">12</span>
+    }
+  }
+}</code></pre>
+    <div class="response-panel__note">Paper. لا يوجد serverName في عناصر اللاعبين.</div>
+  </div></div><div data-status-panel="200" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;items&quot;</span><span class="tok-punc">:</span> [
+      {
+        <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>,
+        <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Mira_&quot;</span>,
+        <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>
+      },
+      {
+        <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;c9f0f895-fb98-4c1e-9a3a-6b7d2e8c4f12&quot;</span>,
+        <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Karim_22&quot;</span>,
+        <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;survival&quot;</span>
+      }
+    ],
+    <span class="tok-key">&quot;pagination&quot;</span><span class="tok-punc">:</span> {
+      <span class="tok-key">&quot;limit&quot;</span><span class="tok-punc">:</span> <span class="tok-num">2</span>,
+      <span class="tok-key">&quot;offset&quot;</span><span class="tok-punc">:</span> <span class="tok-num">0</span>,
+      <span class="tok-key">&quot;total&quot;</span><span class="tok-punc">:</span> <span class="tok-num">37</span>
+    }
+  }
+}</code></pre>
+    <div class="response-panel__note">Velocity. تضيف العناصر اسم السيرفر الخلفي الحالي.</div>
+  </div></div><div data-status-panel="400" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">400 Bad Request</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;INVALID_REQUEST&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;limit is out of range.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="401" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">401 Unauthorized</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>حقول الاستجابة</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>النوع</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>data.items[].uuid</td><td><code>uuid</code></td><td>معرّف اللاعب UUID.</td></tr><tr><td>data.items[].username</td><td><code>string</code></td><td>اسم المستخدم الحالي، حتى 64 حرفًا.</td></tr><tr><td>data.items[].serverName</td><td><code>string?</code></td><td>في Velocity فقط. السيرفر الخلفي الحالي المعروف.</td></tr><tr><td>data.pagination</td><td><code>object</code></td><td>limit و offset و total بعد التصفية.</td></tr></tbody>
+    </table></div>
+  </div>
+      <p class="endpoint__note">يقبل limit القيم 1–100 (الافتراضي 50)، ويقبل offset القيم 0–100000 (الافتراضي 0). المعاملات المكررة أو غير المعروفة تعيد 400.</p>
+    </div>
+  </article><article class="endpoint" id="player" data-platforms="paper velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/players/{uuid}</h3>
+        <p class="endpoint__summary">احصل على لاعب متصل واحد عبر UUID.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--cream">النسختان</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">يعيد اللاعب فقط ما دام في اللقطة الحالية. قد يظهر اللاعب الذي خرج بين لقطتين لمدة دورة تحديث واحدة. يعيد UUID غير المعروف أو غير المتصل 404، ويعيد UUID غير الصالح 400.</p>
+      <div class="params">
+    <h3>المعاملات</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>الموقع</th><th>النوع</th><th>مطلوب</th><th>الافتراضي</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>uuid</td><td>path</td><td>uuid</td><td>نعم</td><td><code>—</code></td><td>UUID اللاعب الكامل مع الشرطات.</td></tr></tbody>
+    </table></div>
+  </div>
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>الطلب</span><code dir="ltr">GET /api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01</code></p>
+    <div class="code-tabs" role="tablist" aria-label="الطلب">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-player-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-player-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-player-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-player-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-player-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-player-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/players/8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>الاستجابة</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="الحالة">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-player">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="200" data-owner="status-player">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="400" data-owner="status-player">400</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="404" data-owner="status-player">404</button>
+          </div>
+          <div data-status-set="status-player">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>,
+    <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Mira_&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="200" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>,
+    <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Mira_&quot;</span>,
+    <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>
+  }
+}</code></pre>
+    <div class="response-panel__note">نسخة Velocity.</div>
+  </div></div><div data-status-panel="400" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">400 Bad Request</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;INVALID_REQUEST&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Player UUID is invalid.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="404" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">404 Not Found</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;NOT_FOUND&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Resource not found.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>حقول الاستجابة</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>النوع</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>data.uuid</td><td><code>uuid</code></td><td>معرّف اللاعب UUID.</td></tr><tr><td>data.username</td><td><code>string</code></td><td>اسم المستخدم الحالي.</td></tr><tr><td>data.serverName</td><td><code>string?</code></td><td>في Velocity فقط. السيرفر الخلفي الحالي المعروف.</td></tr></tbody>
+    </table></div>
+  </div>
+      
+    </div>
+  </article>
+          </section><section class="api-group" id="group-paper" data-group="paper">
+            <h2>Paper فقط</h2>
+            <p class="callout">تعيد هذه المسارات 404 على Velocity.</p>
+            <article class="endpoint" id="server" data-platforms="paper">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/server</h3>
+        <p class="endpoint__summary">بيانات سيرفر Paper الوصفية.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--dark">Paper فقط</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">يعيد اسم السيرفر والتطبيق وإصدار البرنامج وإصدار Java كما يبلّغ عنها Paper. يوجد هذا المسار في نسخة Paper فقط؛ وعلى Velocity يعيد المسار نفسه 404.</p>
+      
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>الطلب</span><code dir="ltr">GET /api/v1/server</code></p>
+    <div class="code-tabs" role="tablist" aria-label="الطلب">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-server-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-server-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-server-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-server-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/server</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/server&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-server-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/server</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/server&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-server-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/server</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/server&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>الاستجابة</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="الحالة">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-server">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="401" data-owner="status-server">401</button>
+          </div>
+          <div data-status-set="status-server">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;name&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;survival&quot;</span>,
+    <span class="tok-key">&quot;implementation&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Paper&quot;</span>,
+    <span class="tok-key">&quot;version&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;1.21.11&quot;</span>,
+    <span class="tok-key">&quot;javaVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;21.0.13.1&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="401" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">401 Unauthorized</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>حقول الاستجابة</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>النوع</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>data.name</td><td><code>string</code></td><td>اسم السيرفر من Paper.</td></tr><tr><td>data.implementation</td><td><code>string</code></td><td>دائمًا Paper في هذا المسار.</td></tr><tr><td>data.version</td><td><code>string</code></td><td>إصدار برنامج المنصة.</td></tr><tr><td>data.javaVersion</td><td><code>string</code></td><td>نص إصدار JVM.</td></tr></tbody>
+    </table></div>
+  </div>
+      
+    </div>
+  </article>
+          </section><section class="api-group" id="group-velocity" data-group="velocity">
+            <h2>Velocity فقط</h2>
+            <p class="callout">تعيد هذه المسارات 404 على Paper.</p>
+            <article class="endpoint" id="servers" data-platforms="velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/servers</h3>
+        <p class="endpoint__summary">اعرض السيرفرات الخلفية المسجلة في Velocity.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--orange">Velocity فقط</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">يعيد كل سيرفر خلفي مسجل في الوكيل مع حالة ping المخزنة. تأتي الأسماء من سجل Velocity، ولا تُعاد عناوين السيرفرات الخلفية أبدًا. القائمة لقطة، وليست استعلامًا حيًا من كل سيرفر.</p>
+      
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>الطلب</span><code dir="ltr">GET /api/v1/servers</code></p>
+    <div class="code-tabs" role="tablist" aria-label="الطلب">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-servers-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-servers-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-servers-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-servers-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/servers&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-servers-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/servers&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-servers-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/servers&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>الاستجابة</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="الحالة">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-servers">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="401" data-owner="status-servers">401</button>
+          </div>
+          <div data-status-set="status-servers">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;items&quot;</span><span class="tok-punc">:</span> [
+      {
+        <span class="tok-key">&quot;name&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>,
+        <span class="tok-key">&quot;health&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;ONLINE&quot;</span>,
+        <span class="tok-key">&quot;pingMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">18</span>,
+        <span class="tok-key">&quot;checkedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:02.007Z&quot;</span>
+      },
+      {
+        <span class="tok-key">&quot;name&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;survival&quot;</span>,
+        <span class="tok-key">&quot;health&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;ONLINE&quot;</span>,
+        <span class="tok-key">&quot;pingMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">24</span>,
+        <span class="tok-key">&quot;checkedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:02.043Z&quot;</span>
+      },
+      {
+        <span class="tok-key">&quot;name&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;creative&quot;</span>,
+        <span class="tok-key">&quot;health&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;STALE&quot;</span>,
+        <span class="tok-key">&quot;pingMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">61</span>,
+        <span class="tok-key">&quot;checkedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:41:31.512Z&quot;</span>
+      }
+    ],
+    <span class="tok-key">&quot;total&quot;</span><span class="tok-punc">:</span> <span class="tok-num">3</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="401" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">401 Unauthorized</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>حقول الاستجابة</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>النوع</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>data.items[].name</td><td><code>string</code></td><td>اسم السيرفر الخلفي، 1–64 حرفًا آمنًا.</td></tr><tr><td>data.items[].health</td><td><code>UNKNOWN | ONLINE | OFFLINE | STALE</code></td><td>حالة ping المخزنة.</td></tr><tr><td>data.items[].pingMs</td><td><code>integer?</code></td><td>آخر ping مقاس، أو null.</td></tr><tr><td>data.items[].checkedAt</td><td><code>timestamp?</code></td><td>وقت فحص ping، أو null.</td></tr><tr><td>data.total</td><td><code>integer</code></td><td>عدد السيرفرات الخلفية المسجلة.</td></tr></tbody>
+    </table></div>
+  </div>
+      <p class="endpoint__note">تعني ONLINE أن آخر ping مجدول لقائمة السيرفرات نجح. هذا لا يثبت أن تطبيق السيرفر الخلفي سليم.</p>
+    </div>
+  </article><article class="endpoint" id="server-detail" data-platforms="velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/servers/{serverName}</h3>
+        <p class="endpoint__summary">احصل على سيرفر خلفي مسجل واحد.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--orange">Velocity فقط</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">يعيد السيرفر الخلفي المسجل وحالته المخزنة. يجب أن يطابق الاسم ^[A-Za-z0-9_-]{1,64}$. يعيد السيرفر غير المعروف 404. الاستجابة مطابقة لاستجابة مسار الصحة.</p>
+      <div class="params">
+    <h3>المعاملات</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>الموقع</th><th>النوع</th><th>مطلوب</th><th>الافتراضي</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>serverName</td><td>path</td><td>string</td><td>نعم</td><td><code>—</code></td><td>اسم السيرفر الخلفي المسجل.</td></tr></tbody>
+    </table></div>
+  </div>
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>الطلب</span><code dir="ltr">GET /api/v1/servers/lobby</code></p>
+    <div class="code-tabs" role="tablist" aria-label="الطلب">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-server-detail-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-server-detail-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-server-detail-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-server-detail-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/servers/lobby&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-server-detail-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/servers/lobby&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-server-detail-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/servers/lobby&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>الاستجابة</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="الحالة">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-server-detail">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="404" data-owner="status-server-detail">404</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="401" data-owner="status-server-detail">401</button>
+          </div>
+          <div data-status-set="status-server-detail">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;name&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>,
+    <span class="tok-key">&quot;health&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;ONLINE&quot;</span>,
+    <span class="tok-key">&quot;pingMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">18</span>,
+    <span class="tok-key">&quot;checkedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:02.007Z&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="404" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">404 Not Found</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;NOT_FOUND&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Resource not found.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="401" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">401 Unauthorized</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>حقول الاستجابة</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>النوع</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>data.name</td><td><code>string</code></td><td>اسم السيرفر الخلفي.</td></tr><tr><td>data.health</td><td><code>enum</code></td><td>حالة ping المخزنة.</td></tr><tr><td>data.pingMs</td><td><code>integer?</code></td><td>آخر ping بالمللي ثانية، أو null.</td></tr><tr><td>data.checkedAt</td><td><code>timestamp?</code></td><td>وقت آخر ping، أو null.</td></tr></tbody>
+    </table></div>
+  </div>
+      
+    </div>
+  </article><article class="endpoint" id="server-players" data-platforms="velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/servers/{serverName}/players</h3>
+        <p class="endpoint__summary">اعرض اللاعبين المتصلين عبر الوكيل على سيرفر خلفي واحد.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--orange">Velocity فقط</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">تُصفّى لقطة اللاعبين المتصلين في الوكيل حسب السيرفر الخلفي المرتبط بكل لاعب، ثم تُطبّق الصفحات. إذا لم يوجد لاعبون على ذلك السيرفر تكون الصفحة فارغة و total صفرًا. يعيد السيرفر غير المعروف 404.</p>
+      <div class="params">
+    <h3>المعاملات</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>الموقع</th><th>النوع</th><th>مطلوب</th><th>الافتراضي</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>serverName</td><td>path</td><td>string</td><td>نعم</td><td><code>—</code></td><td>اسم السيرفر الخلفي المسجل.</td></tr><tr><td>limit</td><td>query</td><td>integer</td><td>لا</td><td><code>50</code></td><td>حجم الصفحة، 1–100.</td></tr><tr><td>offset</td><td>query</td><td>integer</td><td>لا</td><td><code>0</code></td><td>عدد العناصر المتجاوزة، 0–100000.</td></tr></tbody>
+    </table></div>
+  </div>
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>الطلب</span><code dir="ltr">GET /api/v1/servers/lobby/players?limit=2&amp;offset=0</code></p>
+    <div class="code-tabs" role="tablist" aria-label="الطلب">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-server-players-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-server-players-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-server-players-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-server-players-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby/players?limit=2&amp;offset=0</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/servers/lobby/players?limit=2&amp;offset=0&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-server-players-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby/players?limit=2&amp;offset=0</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/servers/lobby/players?limit=2&amp;offset=0&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-server-players-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby/players?limit=2&amp;offset=0</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/servers/lobby/players?limit=2&amp;offset=0&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>الاستجابة</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="الحالة">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-server-players">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="404" data-owner="status-server-players">404</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="401" data-owner="status-server-players">401</button>
+          </div>
+          <div data-status-set="status-server-players">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;items&quot;</span><span class="tok-punc">:</span> [
+      {
+        <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;8f14e45f-ceea-467f-a8d7-1c2f4b9e6a01&quot;</span>,
+        <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Mira_&quot;</span>,
+        <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>
+      },
+      {
+        <span class="tok-key">&quot;uuid&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;a3d1c7e2-5f4b-4b8a-9c6d-2e1f0a9b8c77&quot;</span>,
+        <span class="tok-key">&quot;username&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Samer&quot;</span>,
+        <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>
+      }
+    ],
+    <span class="tok-key">&quot;pagination&quot;</span><span class="tok-punc">:</span> {
+      <span class="tok-key">&quot;limit&quot;</span><span class="tok-punc">:</span> <span class="tok-num">2</span>,
+      <span class="tok-key">&quot;offset&quot;</span><span class="tok-punc">:</span> <span class="tok-num">0</span>,
+      <span class="tok-key">&quot;total&quot;</span><span class="tok-punc">:</span> <span class="tok-num">14</span>
+    }
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="404" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">404 Not Found</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;NOT_FOUND&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Resource not found.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="401" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">401 Unauthorized</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>حقول الاستجابة</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>النوع</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>data.items[].uuid</td><td><code>uuid</code></td><td>معرّف اللاعب.</td></tr><tr><td>data.items[].username</td><td><code>string</code></td><td>اسم المستخدم الحالي.</td></tr><tr><td>data.items[].serverName</td><td><code>string</code></td><td>اسم السيرفر الخلفي المصفّى.</td></tr><tr><td>data.pagination</td><td><code>object</code></td><td>limit و offset و total لهذا السيرفر.</td></tr></tbody>
+    </table></div>
+  </div>
+      <p class="endpoint__note">يُحتسب اللاعب على سيرفر خلفي واحد في كل لحظة، وفق ربط الوكيل الحالي.</p>
+    </div>
+  </article><article class="endpoint" id="server-health" data-platforms="velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/api/v1/servers/{serverName}/health</h3>
+        <p class="endpoint__summary">احصل على حالة ping المخزنة للسيرفر الخلفي.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--orange">Velocity فقط</span>
+    <span class="badge badge--outline">Bearer</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">يعيد الحقول الأربعة نفسها الموجودة في مسار السيرفر الخلفي: name وhealth وpingMs وcheckedAt. تصبح الحالة STALE عندما يكون آخر فحص أقدم من max(30 ثانية، ثلاث دورات ping). نجاح ping ليس ضمانًا لصحة التطبيق كاملة.</p>
+      <div class="params">
+    <h3>المعاملات</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>الموقع</th><th>النوع</th><th>مطلوب</th><th>الافتراضي</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>serverName</td><td>path</td><td>string</td><td>نعم</td><td><code>—</code></td><td>اسم السيرفر الخلفي المسجل.</td></tr></tbody>
+    </table></div>
+  </div>
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>الطلب</span><code dir="ltr">GET /api/v1/servers/lobby/health</code></p>
+    <div class="code-tabs" role="tablist" aria-label="الطلب">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-server-health-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-server-health-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-server-health-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-server-health-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby/health</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-flag">--header</span> <span class="tok-str">&quot;Authorization: Bearer $NETRA_KEY&quot;</span> \
+  <span class="tok-str">&quot;{{BASE}}/api/v1/servers/lobby/health&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-server-health-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby/health</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/api/v1/servers/lobby/health&quot;</span>, {
+  <span class="tok-key">headers</span>: { <span class="tok-key">Authorization</span>: <span class="tok-str">`Bearer ${process.env.NETRA_KEY}`</span> }
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body.data);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-server-health-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/api/v1/servers/lobby/health</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/api/v1/servers/lobby/health&quot;</span>,
+    <span class="tok-key">headers</span>={<span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {os.environ['NETRA_KEY']}&quot;</span>},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json()[<span class="tok-str">&quot;data&quot;</span>])</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>الاستجابة</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="الحالة">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-server-health">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="404" data-owner="status-server-health">404</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="401" data-owner="status-server-health">401</button>
+          </div>
+          <div data-status-set="status-server-health">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;name&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;lobby&quot;</span>,
+    <span class="tok-key">&quot;health&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;ONLINE&quot;</span>,
+    <span class="tok-key">&quot;pingMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">18</span>,
+    <span class="tok-key">&quot;checkedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:02.007Z&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="404" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">404 Not Found</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;NOT_FOUND&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Resource not found.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div><div data-status-panel="401" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--4xx">401 Unauthorized</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>حقول الاستجابة</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>النوع</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>data.name</td><td><code>string</code></td><td>اسم السيرفر الخلفي.</td></tr><tr><td>data.health</td><td><code>enum</code></td><td>UNKNOWN أو ONLINE أو OFFLINE أو STALE.</td></tr><tr><td>data.pingMs</td><td><code>integer?</code></td><td>آخر ping، أو null.</td></tr><tr><td>data.checkedAt</td><td><code>timestamp?</code></td><td>آخر فحص، أو null.</td></tr></tbody>
+    </table></div>
+  </div>
+      
+    </div>
+  </article>
+          </section><section class="api-group" id="group-health" data-group="health">
+            <h2>فحوص الصحة</h2>
+            <p class="callout">بلا مصادقة. تعيد حقل status واحدًا، لا غلاف meta.</p>
+            <article class="endpoint" id="health-live" data-platforms="paper velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/health/live</h3>
+        <p class="endpoint__summary">فحص الحياة. بلا مصادقة.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--cream">النسختان</span>
+    <span class="badge badge--outline">بلا مصادقة</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">يستجيب بمجرد أن يبدأ مستمع HTTP بالعمل. لا يكشف سوى حقل واحد، ولا يثبت وجود لقطة. استخدمه لمراقبة العملية، لا لجهوزية الحركة.</p>
+      
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>الطلب</span><code dir="ltr">GET /health/live</code></p>
+    <div class="code-tabs" role="tablist" aria-label="الطلب">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-health-live-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-health-live-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-health-live-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-health-live-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/health/live</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-str">&quot;{{BASE}}/health/live&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-health-live-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/health/live</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/health/live&quot;</span>, {
+  <span class="tok-key">headers</span>: {}
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-health-live-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/health/live</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/health/live&quot;</span>,
+    <span class="tok-key">headers</span>={},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json())</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>الاستجابة</span><span>JSON</span></p>
+          <div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;status&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;ok&quot;</span>
+}</code></pre>
+    
+  </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>حقول الاستجابة</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>النوع</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>status</td><td><code>ok</code></td><td>قيمة ثابتة عندما يكون المستمع حيًا.</td></tr></tbody>
+    </table></div>
+  </div>
+      
+    </div>
+  </article><article class="endpoint" id="health-ready" data-platforms="paper velocity">
+    <header class="endpoint__head">
+      <span class="method method--get">GET</span>
+      <div class="endpoint__titles">
+        <h3 class="endpoint__path" dir="ltr">/health/ready</h3>
+        <p class="endpoint__summary">فحص جهوزية اللقطة. بلا مصادقة.</p>
+      </div>
+      <div class="endpoint__badges">
+    <span class="badge badge--cream">النسختان</span>
+    <span class="badge badge--outline">بلا مصادقة</span>
+  </div>
+    </header>
+    <div class="endpoint__body">
+      <p class="endpoint__desc">يعيد ready فقط بعد وجود أول لقطة غير قابلة للتغيير. قبل ذلك يعيد 503 مع not_ready. الفحص بلا مصادقة ومحدود عمدًا.</p>
+      
+      <div class="endpoint__grid">
+        <div class="panel">
+    <p class="panel__label"><span>الطلب</span><code dir="ltr">GET /health/ready</code></p>
+    <div class="code-tabs" role="tablist" aria-label="الطلب">
+      <button type="button" role="tab" aria-selected="true" data-req-tab="curl" data-target="req-health-ready-curl">cURL</button><button type="button" role="tab" aria-selected="false" data-req-tab="js" data-target="req-health-ready-js">JavaScript</button><button type="button" role="tab" aria-selected="false" data-req-tab="py" data-target="req-health-ready-py">Python</button>
+    </div>
+    <div data-req-panel="curl" data-owner="req-health-ready-curl" class="is-active">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/health/ready</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">curl</span> <span class="tok-flag">--silent</span> <span class="tok-flag">--show-error</span> \
+  <span class="tok-str">&quot;{{BASE}}/health/ready&quot;</span></code></pre></div>
+      </div>
+    </div><div data-req-panel="js" data-owner="req-health-ready-js" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/health/ready</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">const</span> res = <span class="tok-key">await</span> <span class="tok-key">fetch</span>(<span class="tok-str">&quot;{{BASE}}/health/ready&quot;</span>, {
+  <span class="tok-key">headers</span>: {}
+});
+<span class="tok-key">if</span> (!res.ok) <span class="tok-key">throw</span> <span class="tok-key">new</span> Error(<span class="tok-key">await</span> res.text());
+<span class="tok-key">const</span> body = <span class="tok-key">await</span> res.json();
+<span class="tok-key">console</span>.log(body);</code></pre></div>
+      </div>
+    </div><div data-req-panel="py" data-owner="req-health-ready-py" class="">
+      <div class="exchange" data-copy-scope>
+        <div class="exchange__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="method method--get">GET</span><span class="exchange__route" dir="ltr">/health/ready</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+        <div class="exchange__body"><pre class="exchange__code" dir="ltr"><code><span class="tok-key">import</span> os
+<span class="tok-key">import</span> requests
+
+res = requests.get(
+    f<span class="tok-str">&quot;{os.environ['NETRA_URL']}/health/ready&quot;</span>,
+    <span class="tok-key">headers</span>={},
+    <span class="tok-key">timeout</span>=10,
+)
+res.raise_for_status()
+<span class="tok-key">print</span>(res.json())</code></pre></div>
+      </div>
+    </div>
+  </div>
+        <div class="panel">
+          <p class="panel__label"><span>الاستجابة</span><span>JSON</span></p>
+          <div class="status-tabs" role="tablist" aria-label="الحالة">
+            <button class="status-tab" type="button" role="tab" aria-selected="true" data-status-tab="200" data-owner="status-health-ready">200</button><button class="status-tab" type="button" role="tab" aria-selected="false" data-status-tab="503" data-owner="status-health-ready">503</button>
+          </div>
+          <div data-status-set="status-health-ready">
+            <div data-status-panel="200" class="is-active"><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--2xx">200 OK</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;status&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;ready&quot;</span>
+}</code></pre>
+    
+  </div></div><div data-status-panel="503" class=""><div class="response-panel" data-copy-scope>
+    <div class="response-panel__head">
+      <span class="status status--5xx">503 Service Unavailable</span>
+      <span>application/json</span>
+      <button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button>
+    </div>
+    <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;status&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;not_ready&quot;</span>
+}</code></pre>
+    
+  </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="params">
+    <h3>حقول الاستجابة</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>الاسم</th><th>النوع</th><th>الوصف</th></tr></thead>
+      <tbody><tr><td>status</td><td><code>ready | not_ready</code></td><td>توفر اللقطة.</td></tr></tbody>
+    </table></div>
+  </div>
+      
+    </div>
+  </article>
+          </section>
+      </div>
+
+      <section class="api-group" id="errors" data-group="errors">
+        <h2>مرجع الأخطاء</h2>
+        <p>شكل خطأ واحد لكل فشل. معرّف الطلب معتم؛ استخدمه لمطابقة فشل العميل مع سجلات السيرفر.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>الاسم</th><th>النوع</th><th>الوصف</th></tr></thead>
+          <tbody><tr><td><code>error.code</code></td><td><code>string</code></td><td>رمز ثابت قابل للقراءة آليًا.</td></tr><tr><td><code>error.message</code></td><td><code>string</code></td><td>وصف عام. لا يتضمن أسرارًا أو تتبعات.</td></tr><tr><td><code>error.requestId</code></td><td><code>uuid</code></td><td>معرّف معتم لهذه الاستجابة.</td></tr></tbody>
+        </table></div>
+        <div class="grid grid--2" style="margin-top:24px">
+          <div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--4xx">400</span><code style="font-size:11px;color:var(--primary-deep)">INVALID_REQUEST</code></div>
+            <p class="card__text" style="margin-bottom:14px">معامل استعلام أو مسار غير صالح، أو مكرر، أو غير معروف.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--4xx">400 Bad Request</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;INVALID_REQUEST&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;limit is out of range.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div><div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--4xx">401</span><code style="font-size:11px;color:var(--primary-deep)">UNAUTHORIZED</code></div>
+            <p class="card__text" style="margin-bottom:14px">رمز Bearer مفقود أو غير صالح.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--4xx">401 Unauthorized</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;UNAUTHORIZED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;A valid bearer token is required.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div><div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--4xx">404</span><code style="font-size:11px;color:var(--primary-deep)">NOT_FOUND</code></div>
+            <p class="card__text" style="margin-bottom:14px">المسار أو UUID اللاعب أو اسم السيرفر الخلفي غير موجود.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--4xx">404 Not Found</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;NOT_FOUND&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Resource not found.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div><div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--4xx">405</span><code style="font-size:11px;color:var(--primary-deep)">METHOD_NOT_ALLOWED</code></div>
+            <p class="card__text" style="margin-bottom:14px">الطريقة ليست GET. تحمل الاستجابة الترويسة Allow: GET.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--4xx">405 Method Not Allowed</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;METHOD_NOT_ALLOWED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Only GET is allowed.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div><div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--4xx">413</span><code style="font-size:11px;color:var(--primary-deep)">REQUEST_TOO_LARGE</code></div>
+            <p class="card__text" style="margin-bottom:14px">هدف الطلب أو ترويساته أو جسمه يتجاوز الحد المقبول.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--4xx">413 Payload Too Large</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;REQUEST_TOO_LARGE&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Request limits exceeded.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div><div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--4xx">429</span><code style="font-size:11px;color:var(--primary-deep)">RATE_LIMITED</code></div>
+            <p class="card__text" style="margin-bottom:14px">استُهلك حد المعدل بعد المصادقة. Retry-After: 1.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--4xx">429 Too Many Requests</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;RATE_LIMITED&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;Request rate limit exceeded.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div><div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--5xx">500</span><code style="font-size:11px;color:var(--primary-deep)">INTERNAL_ERROR</code></div>
+            <p class="card__text" style="margin-bottom:14px">خطأ داخلي غير متوقع. لا تُكشف التفاصيل.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--5xx">500 Internal Server Error</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;INTERNAL_ERROR&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;An internal error occurred.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div><div class="card" style="padding:20px">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><span class="status status--5xx">503</span><code style="font-size:11px;color:var(--primary-deep)">NOT_READY</code></div>
+            <p class="card__text" style="margin-bottom:14px">أول لقطة غير متاحة بعد.</p>
+            <div class="response-panel" data-copy-scope>
+              <div class="response-panel__head"><span class="status status--5xx">503 Service Unavailable</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+              <pre dir="ltr" style="max-height:180px"><code>{
+  <span class="tok-key">&quot;error&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;code&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;NOT_READY&quot;</span>,
+    <span class="tok-key">&quot;message&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;API is not ready.&quot;</span>,
+    <span class="tok-key">&quot;requestId&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;9b2f0b7e-6e0b-4a57-9f4e-2a7c8d1f3a55&quot;</span>
+  }
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="api-group" id="limits" data-group="limits">
+        <h2>الحدود باختصار</h2>
+        <div class="status-grid">
+          <div class="status-item"><code>حجم الصفحة</code><span>1–100 عنصر</span></div><div class="status-item"><code>الإزاحة</code><span>0–100000</span></div><div class="status-item"><code>المعدل</code><span>30 طلب/ث · دفعة 60</span></div><div class="status-item"><code>الاتصالات</code><span>128</span></div><div class="status-item"><code>هدف الطلب</code><span>2048 حرفًا</span></div><div class="status-item"><code>سلسلة الاستعلام</code><span>1024 حرفًا</span></div><div class="status-item"><code>الترويسات</code><span>64</span></div><div class="status-item"><code>مهلة الطلب</code><span>10 ث</span></div>
+        </div>
+      </section>
+
+      <section class="api-group" id="envelope" data-group="envelope">
+        <h2>الغلاف</h2>
+        <p>كل نجاح مصادق يعيد meta وdata. data خاصة بالمسار؛ وmeta هي الحقول الخمسة نفسها دائمًا.</p>
+        <div class="codeblock " data-copy-scope>
+  <div class="codeblock__head"><span class="exchange__dots"><i></i><i></i><i></i></span><span class="codeblock__label">غلاف النجاح</span><button class="copy" type="button" data-copy aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>نسخ</span></button></div>
+  <pre dir="ltr"><code>{
+  <span class="tok-key">&quot;meta&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;apiVersion&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;v1&quot;</span>,
+    <span class="tok-key">&quot;observedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.118Z&quot;</span>,
+    <span class="tok-key">&quot;generatedAt&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;2026-12-04T19:42:06.402Z&quot;</span>,
+    <span class="tok-key">&quot;dataAgeMs&quot;</span><span class="tok-punc">:</span> <span class="tok-num">284</span>,
+    <span class="tok-key">&quot;freshness&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;FRESH&quot;</span>
+  },
+  <span class="tok-key">&quot;data&quot;</span><span class="tok-punc">:</span> {
+    <span class="tok-key">&quot;edition&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;PAPER&quot;</span>,
+    <span class="tok-key">&quot;serverName&quot;</span><span class="tok-punc">:</span> <span class="tok-str">&quot;survival&quot;</span>,
+    <span class="tok-key">&quot;onlinePlayers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">12</span>,
+    <span class="tok-key">&quot;maxPlayers&quot;</span><span class="tok-punc">:</span> <span class="tok-num">100</span>
+  }
+}</code></pre>
+</div>
+      </section>
+
+      <div class="feedback" data-feedback>
+    <div class="feedback__copy"><strong>هل كانت هذه الصفحة مفيدة؟</strong><span>نقرة واحدة. بلا حساب ولا نموذج.</span></div>
+    <div class="feedback__actions" data-feedback-actions>
+      <button class="feedback__btn" type="button" data-feedback-value="yes">نعم</button>
+      <button class="feedback__btn" type="button" data-feedback-value="no">لا</button>
+    </div>
+    <p class="feedback__thanks" data-feedback-thanks hidden>شكرًا. تبقى إجابتك في هذا المتصفح.</p>
+  </div>
+    </div>
+  </div>
+</main>
+  <div class="sunset" aria-hidden="true"></div>
+  <footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../">
+          <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2.5 16C7.2 9.2 11.7 6 16 6s8.8 3.2 13.5 10C24.8 22.8 20.3 26 16 26S7.2 22.8 2.5 16Z" stroke="currentColor" stroke-width="2.1"/><circle cx="16" cy="16" r="4.2" fill="#fa520f"/><circle cx="16" cy="16" r="1.4" fill="#fff8e0"/></svg>
+          <span class="brand__word">NETRA<b>_</b></span>
+        </a>
+        <p class="footer__blurb">واجهة REST للقراءة فقط لسيرفرات Paper ووكلاء Velocity. بُنيت كإضافة Netra، وموثّقة بالعربية والإنجليزية.</p>
+      </div>
+      <div class="footer__col">
+        <h3>التوثيق</h3>
+        <ul>
+          <li><a href="../guide/">الدليل</a></li>
+          <li><a href="../api/">مرجع API</a></li>
+          <li><a href="../guide/#compatibility">التوافق</a></li>
+          <li><a href="../guide/#release">حالة الإصدار</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>المشروع</h3>
+        <ul>
+          <li><a href="https://github.com/motaz-darawsha/netra-api" rel="noopener">مستودع المصدر</a></li>
+          <li><a href="https://github.com/motaz-darawsha/netra-api/issues" rel="noopener">المشكلات</a></li>
+          <li><a href="https://github.com/motaz-darawsha/netra-api/security/advisories" rel="noopener">تنبيهات الأمان</a></li>
+          <li><a href="https://github.com/motaz-darawsha/netra-api-docs" rel="noopener">مصدر التوثيق</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>قانوني</h3>
+        <ul>
+          <li><a href="https://github.com/motaz-darawsha/netra-api/blob/main/LICENSE" rel="noopener">Apache-2.0</a></li>
+          <li><a href="../guide/#security">نموذج الأمان</a></li>
+          <li><a href="https://github.com/motaz-darawsha/netra-api-docs/blob/main/DESIGN.md" rel="noopener">نظام التصميم</a></li>
+          <li><a href="../api/#errors">مرجع الأخطاء</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Netra · التوثيق والكود.</span>
+      <span>الصور عبر Unsplash · الرسوم عبر <a href="https://kitbitz.art" rel="noopener">Kitbitz</a> (CC0)</span>
+      <span>Netra غير تابعة لـ PaperMC أو Velocity أو Mojang.</span>
+      <span class="footer__license"><i aria-hidden="true"></i> Apache-2.0</span>
+    </div>
+  </div>
+</footer>
+  <dialog class="search-dialog" data-search-dialog aria-label="ابحث في التوثيق">
+  <div class="search-dialog__box">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+    <input class="search-dialog__input" type="search" autocomplete="off" spellcheck="false" placeholder="ابحث عن مسار أو حقل أو موضوع…" aria-label="ابحث في التوثيق" data-search-input>
+    <button class="search-dialog__close" type="button" data-search-close>Esc</button>
+  </div>
+  <div class="search-dialog__results" data-search-results>
+    <p class="search-dialog__hint">اكتب مسارًا أو حقلًا أو موضوعًا.</p>
+  </div>
+  <div class="search-dialog__foot"><span><kbd>↑</kbd> <kbd>↓</kbd> للتنقل</span><span><kbd>↵</kbd> للفتح</span><span><kbd>esc</kbd> للإغلاق</span></div>
+</dialog>
+  <script type="application/json" id="search-data">[{"p":"نظرة عامة","t":"شبكتك، بصيغة JSON.","d":"حالة السيرفر واللاعبين المتصلين والسيرفرات الخلفية من سيرفرات ماينكرافت. مفتاح واحد، ردود محدودة، وحقل حداثة في كل استجابة.","h":"../index.html#top","k":"overview api rest paper velocity json"},{"p":"نظرة عامة","t":"نسختان، عقد واحد.","d":"تجيب Paper عن سيرفر واحد. ويجيب Velocity عن الوكيل وكل سيرفر خلفي يعرفه. غلاف الاستجابة متطابق، لذا يمكن للعميل تبديل النسخة دون تغيير المحلّل.","h":"../index.html#editions","k":"paper velocity editions port 8765 8766"},{"p":"نظرة عامة","t":"شاهد شكل الاستجابة.","d":"كل استجابة ناجحة تحمل غلاف meta نفسه وكائن data خاصًا بالمسار. بدّل المسار لترى الطلب والحمولة الدقيقة.","h":"../index.html#preview","k":"request response status players health json"},{"p":"نظرة عامة","t":"ما الذي تعد به كل استجابة.","d":"الحداثة جزء من العقد، لا فكرة لاحقة. كل حمولة تخبرك متى رُصدت المنصة، ومتى بُنيت الاستجابة، وعمر البيانات.","h":"../index.html#envelope","k":"meta observedAt generatedAt dataAgeMs freshness stale"},{"p":"نظرة عامة","t":"القراءة فقط هي الميزة.","d":"لا توجد واجهة إدارة عن بُعد لتعطيلها، لأنها لم تُبنَ. تعرض الواجهة الحضور، لا التحكم.","h":"../index.html#read-only","k":"security read-only bearer ip write"},{"p":"نظرة عامة","t":"ابدأ في ثلاث خطوات.","d":"ثبّت الحزمة المناسبة لمنصتك، واقرأ المفتاح المولّد، وأرسل طلبًا واحدًا مصادقًا. يبقى المستمع على loopback حتى تضع وكيل TLS أمامه.","h":"../index.html#start","k":"install quick start curl key bearer"},{"p":"الدليل","t":"ثبّت Netra، ثم اقرأ مفتاحًا واحدًا.","d":"حزمتان، منفذان، ونموذج مصادقة واحد. الواجهة للقراءة فقط من أول طلب، ويبقى المستمع على loopback حتى تضع وكيل TLS أمامه.","h":"../guide/#","k":"install guide authentication key listener"},{"p":"الدليل","t":"ما تحتاجه","d":"تصدر Netra كحزم منفصلة لـ Paper وVelocity. ثبّت الحزمة المطابقة للمنصة التي تشغّلها فقط. الخلط بينها غير مدعوم، ولا يُدّعى توافق Folia أو Purpur.","h":"../guide/#requirements","k":"ما تحتاجه"},{"p":"الدليل","t":"ثبّت الحزمة","d":"ضع الحزمة في مجلد plugins/ الخاص بالمنصة وشغّل السيرفر أو الوكيل مرة واحدة. ينشئ البرنامج مجلد بياناته، ويكتب إعدادًا افتراضيًا، ويبدأ المستمع، ويولّد مفتاح API عند أول بدء ناجح.","h":"../guide/#install","k":"التثبيت"},{"p":"الدليل","t":"صادق بمفتاح Bearer واحد","d":"كل طلب إلى /api/v1/** يحتاج الترويسة Authorization: Bearer &lt;API_KEY&gt;. المفتاح رمز عشوائي معتم بطول 256 بت يُولَّد محليًا. ليس حساب ماينكرافت، ولا سر توجيه Velocity، ولا JWT.","h":"../guide/#authentication","k":"المصادقة"},{"p":"الدليل","t":"أرسل أول طلب","d":"اقرأ المفتاح في متغير بيئة كي لا يظهر حرفيًا في سجل الأوامر. فحوص الصحة بلا مصادقة، لذا ابدأ بها إذا أردت فقط التأكد من أن المستمع حي.","h":"../guide/#first-request","k":"أول طلب"},{"p":"الدليل","t":"شغّل المستمع","d":"عنوان الربط الافتراضي هو 127.0.0.1. هذا مقصود: صُممت الواجهة لتقف خلف وكيل عكسي محلي أو شبكة خاصة أو جدار ناري، لا على الإنترنت العام مباشرة.","h":"../guide/#listener","k":"المستمع"},{"p":"الدليل","t":"افهم غلاف الاستجابة","d":"الاستجابات الناجحة في /api/v1/** تحمل مفتاحين علويين: meta وdata. فحوص الصحة استثناء: تعيد حقل status واحدًا بلا غلاف.","h":"../guide/#responses","k":"نموذج الاستجابة"},{"p":"الدليل","t":"الأخطاء والحدود","d":"تستخدم الأخطاء شكلًا واحدًا: { \"error\": { \"code\", \"message\", \"requestId\" } }. الرسالة عامة عمدًا. معرّف الطلب معتم ومفيد لمطابقة فشل العميل مع سجلات السيرفر.","h":"../guide/#errors","k":"الأخطاء والحدود"},{"p":"الدليل","t":"التوافق والأدلة","d":"هذه المصفوفة تسجل ما بُني وشُغّل فعليًا في 2026-12-02. ليست وعدًا بأن كل إصدار تصحيحي في السلسلة يعمل. لا يُدّعى توافق Folia أو Purpur.","h":"../guide/#compatibility","k":"التوافق"},{"p":"الدليل","t":"حالة الإصدار: غير جاهز","d":"تبقى بوابة الإصدار NOT READY. نجح البناء النظيف وCI المستضاف، لكن ذلك لا يغلق فجوات التكامل والأمان. لا تصف Netra بأنها جاهزة للإنتاج، ولا تعرّضها لشبكات غير موثوقة.","h":"../guide/#release","k":"حالة الإصدار"},{"p":"الدليل","t":"نموذج الأمان","d":"Netra واجهة حضور للقراءة فقط. تكشف هوية متصلة وأسماء سيرفرات خلفية، لا تحكمًا. لا يوجد مسار كتابة ولا إدارة عن بُعد ولا دردشة أو جرد أو عالم أو صلاحيات.","h":"../guide/#security","k":"الأمان"},{"p":"مرجع API","t":"كل مسار، وكل حقل.","d":"اختر نسخة، ثم اقرأ الطلب والاستجابة الدقيقة. المسارات المعلّمة Both موجودة في Paper وVelocity. مسارات Velocity تعيد 404 على Paper، والعكس صحيح لمسارات Paper.","h":"../api/#","k":"api reference routes fields"},{"p":"مرجع API","t":"GET /api/v1/status","d":"حالة السيرفر أو الشبكة في لقطة واحدة.","h":"../api/#status","k":"/api/v1/status core paper velocity"},{"p":"مرجع API","t":"GET /api/v1/players","d":"اعرض اللاعبين المتصلين مع ترقيم صفحات محدود.","h":"../api/#players","k":"/api/v1/players core paper velocity"},{"p":"مرجع API","t":"GET /api/v1/players/{uuid}","d":"احصل على لاعب متصل واحد عبر UUID.","h":"../api/#player","k":"/api/v1/players/{uuid} core paper velocity"},{"p":"مرجع API","t":"GET /api/v1/server","d":"بيانات سيرفر Paper الوصفية.","h":"../api/#server","k":"/api/v1/server paper paper"},{"p":"مرجع API","t":"GET /api/v1/servers","d":"اعرض السيرفرات الخلفية المسجلة في Velocity.","h":"../api/#servers","k":"/api/v1/servers velocity velocity"},{"p":"مرجع API","t":"GET /api/v1/servers/{serverName}","d":"احصل على سيرفر خلفي مسجل واحد.","h":"../api/#server-detail","k":"/api/v1/servers/{serverName} velocity velocity"},{"p":"مرجع API","t":"GET /api/v1/servers/{serverName}/players","d":"اعرض اللاعبين المتصلين عبر الوكيل على سيرفر خلفي واحد.","h":"../api/#server-players","k":"/api/v1/servers/{serverName}/players velocity velocity"},{"p":"مرجع API","t":"GET /api/v1/servers/{serverName}/health","d":"احصل على حالة ping المخزنة للسيرفر الخلفي.","h":"../api/#server-health","k":"/api/v1/servers/{serverName}/health velocity velocity"},{"p":"مرجع API","t":"GET /health/live","d":"فحص الحياة. بلا مصادقة.","h":"../api/#health-live","k":"/health/live health paper velocity"},{"p":"مرجع API","t":"GET /health/ready","d":"فحص جهوزية اللقطة. بلا مصادقة.","h":"../api/#health-ready","k":"/health/ready health paper velocity"},{"p":"مرجع API","t":"مرجع الأخطاء","d":"شكل خطأ واحد لكل فشل. معرّف الطلب معتم؛ استخدمه لمطابقة فشل العميل مع سجلات السيرفر.","h":"../api/#errors","k":"errors status 401 404 429 500 503"},{"p":"مرجع API","t":"الحدود باختصار","d":"حجم الصفحة: 1–100 عنصر · الإزاحة: 0–100000 · المعدل: 30 طلب/ث · دفعة 60 · الاتصالات: 128 · هدف الطلب: 2048 حرفًا · سلسلة الاستعلام: 1024 حرفًا · الترويسات: 64 · مهلة الطلب: 10 ث","h":"../api/#limits","k":"limits rate pagination"},{"p":"مرجع API","t":"الغلاف","d":"كل نجاح مصادق يعيد meta وdata. data خاصة بالمسار؛ وmeta هي الحقول الخمسة نفسها دائمًا.","h":"../api/#envelope","k":"meta envelope freshness"}]</script>
+  <script>window.__NETRA_LANG__="ar";window.__NETRA_OTHER__="../../api/";window.__NETRA_BASE__="../../assets/";</script>
+</body>
+</html>
